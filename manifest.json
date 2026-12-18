@@ -1,72 +1,72 @@
 {
   "name": "Herdr Mobile",
-  "version": "1.0.11",
-  "version_code": 12,
-  "release_title": "Herdr Mobile v1.0.11",
-  "release_notes": "v1.0.11：\n1. 极速自动升级：前台 30 秒轻量检测与 Companion 重连秒触发，Wi-Fi/4G/5G 全网络自动分片高速下载并校验，下载完成自动拉起系统安装（后台完成发通知并在回到 App 时自动弹出）。\n2. 默认对话模式：打开 Agent 会话默认进入对话界面，随时可一键切回 TUI 终端并记住选择。\n3. 设置一屏极简：全部能力默认采用最佳配置（光感护眼自动、通知保活全开、自动更新全开），设置首页精简至 5 项一屏直达，低频项收拢至「更多设置」。",
-  "commit": "59f9c68",
-  "updated_at": "2026-12-19 06:53:42 +0800",
+  "version": "1.0.12",
+  "version_code": 13,
+  "release_title": "Herdr Mobile v1.0.12",
+  "release_notes": "v1.0.12：\n1. 首页顶部资源分类栏：统一归类为订阅 / GPU / 本机三区，更紧凑且支持分类互斥展开详情。\n2. 新建空间支持直接创建文件夹：浏览目录时可一键新建单级或多级文件夹并立即使用，搜索框输入不存在的名称也可一键创建。\n3. 纯 TUI 专业体验 + 项目目录栏：精简对话模式切换，终端顶部直接显示当前目录并支持一键查看/编辑项目专属 AGENTS.md。\n4. 输入框草稿与附件记忆：切换页面或重启 App 自动保留未发送文字与图片附件。\n5. TUI 快捷点按增强：直接点击终端内快捷键提示（Press up to edit、ctrl+o、alt+m 等）即可触发，支持智能提示栏与终端菜单。\n6. TUI 输出时间戳：每段实时输出右侧静默标注精确 HH:MM:SS 时间，支持历史回填与末次输出时间提示。\n7. Git 面板修复：修复首次打开报错并默认展示提交历史。",
+  "commit": "36fb602",
+  "updated_at": "2026-12-19 07:53:12 +0800",
   "apk": {
-    "filename": "Herdr-Mobile-1.0.11-b12.apk",
+    "filename": "Herdr-Mobile-1.0.12-b13.apk",
     "asset_name": "Herdr-Mobile.apk",
-    "bytes": 32770834,
-    "mib": 31.25,
-    "sha256": "63d09a38398554c5a5262bf2b9d9f3c851111f1a0238ad52ffd0abe6748775e5",
-    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/Herdr-Mobile.apk.bin",
+    "bytes": 32753078,
+    "mib": 31.24,
+    "sha256": "9cb03a5f987686d94b0f569eb042977b26ed892f23d3f8b54e845c955f164183",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.12/Herdr-Mobile.apk.bin",
     "github_url": "",
-    "release_title": "Herdr Mobile v1.0.11",
-    "release_notes": "v1.0.11：\n1. 极速自动升级：前台 30 秒轻量检测与 Companion 重连秒触发，Wi-Fi/4G/5G 全网络自动分片高速下载并校验，下载完成自动拉起系统安装（后台完成发通知并在回到 App 时自动弹出）。\n2. 默认对话模式：打开 Agent 会话默认进入对话界面，随时可一键切回 TUI 终端并记住选择。\n3. 设置一屏极简：全部能力默认采用最佳配置（光感护眼自动、通知保活全开、自动更新全开），设置首页精简至 5 项一屏直达，低频项收拢至「更多设置」。",
-    "notes": "v1.0.11：\n1. 极速自动升级：前台 30 秒轻量检测与 Companion 重连秒触发，Wi-Fi/4G/5G 全网络自动分片高速下载并校验，下载完成自动拉起系统安装（后台完成发通知并在回到 App 时自动弹出）。\n2. 默认对话模式：打开 Agent 会话默认进入对话界面，随时可一键切回 TUI 终端并记住选择。\n3. 设置一屏极简：全部能力默认采用最佳配置（光感护眼自动、通知保活全开、自动更新全开），设置首页精简至 5 项一屏直达，低频项收拢至「更多设置」。",
+    "release_title": "Herdr Mobile v1.0.12",
+    "release_notes": "v1.0.12：\n1. 首页顶部资源分类栏：统一归类为订阅 / GPU / 本机三区，更紧凑且支持分类互斥展开详情。\n2. 新建空间支持直接创建文件夹：浏览目录时可一键新建单级或多级文件夹并立即使用，搜索框输入不存在的名称也可一键创建。\n3. 纯 TUI 专业体验 + 项目目录栏：精简对话模式切换，终端顶部直接显示当前目录并支持一键查看/编辑项目专属 AGENTS.md。\n4. 输入框草稿与附件记忆：切换页面或重启 App 自动保留未发送文字与图片附件。\n5. TUI 快捷点按增强：直接点击终端内快捷键提示（Press up to edit、ctrl+o、alt+m 等）即可触发，支持智能提示栏与终端菜单。\n6. TUI 输出时间戳：每段实时输出右侧静默标注精确 HH:MM:SS 时间，支持历史回填与末次输出时间提示。\n7. Git 面板修复：修复首次打开报错并默认展示提交历史。",
+    "notes": "v1.0.12：\n1. 首页顶部资源分类栏：统一归类为订阅 / GPU / 本机三区，更紧凑且支持分类互斥展开详情。\n2. 新建空间支持直接创建文件夹：浏览目录时可一键新建单级或多级文件夹并立即使用，搜索框输入不存在的名称也可一键创建。\n3. 纯 TUI 专业体验 + 项目目录栏：精简对话模式切换，终端顶部直接显示当前目录并支持一键查看/编辑项目专属 AGENTS.md。\n4. 输入框草稿与附件记忆：切换页面或重启 App 自动保留未发送文字与图片附件。\n5. TUI 快捷点按增强：直接点击终端内快捷键提示（Press up to edit、ctrl+o、alt+m 等）即可触发，支持智能提示栏与终端菜单。\n6. TUI 输出时间戳：每段实时输出右侧静默标注精确 HH:MM:SS 时间，支持历史回填与末次输出时间提示。\n7. Git 面板修复：修复首次打开报错并默认展示提交历史。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.11/b12/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.12/b13/part-00.bin",
         "bytes": 8388608,
         "sha256": "67d0210017ab817db5769f284e348cc84adc361cd42a524ffe07470f1be231d9"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.11/b12/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.12/b13/part-01.bin",
         "bytes": 8388608,
         "sha256": "7411284b919682ab6853e4da92400af8926f38408759cbf6a1d19adaa67b1c35"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.11/b12/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.12/b13/part-02.bin",
         "bytes": 8388608,
         "sha256": "26ae229348d8f9f789abd2d42bbd24f4fa48b97740de172728ef9931654b7307"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.11/b12/part-03.bin",
-        "bytes": 7605010,
-        "sha256": "f5cf92a9a6009b10a41dbd07def866b5eaae0a09fb3efa887910c7cacce58fc4"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.12/b13/part-03.bin",
+        "bytes": 7587254,
+        "sha256": "8f36d91991acc10a77f148b9748ae45bf281aad594167a62015ee752de0ed36a"
       }
     ]
   },
   "companion": {
-    "version": "1.0.11",
+    "version": "1.0.12",
     "latest_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json",
     "latest_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json.sig",
-    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/latest.json",
-    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/latest.json.sig",
+    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.12/latest.json",
+    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.12/latest.json.sig",
     "latest_apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/Herdr-Mobile.apk.bin",
     "assets": [
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/herdr-mobile-macos-arm64",
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/herdr-mobile-macos-amd64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.12/herdr-mobile-macos-arm64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.12/herdr-mobile-macos-amd64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-arm64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-amd64"
     ]
   },
   "platforms": {
     "android": {
-      "filename": "Herdr-Mobile-1.0.11-b12.apk",
-      "version": "1.0.11",
-      "version_code": 12,
-      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/Herdr-Mobile.apk.bin",
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/Herdr-Mobile.apk.bin",
-      "bytes": 32770834,
-      "sha256": "63d09a38398554c5a5262bf2b9d9f3c851111f1a0238ad52ffd0abe6748775e5"
+      "filename": "Herdr-Mobile-1.0.12-b13.apk",
+      "version": "1.0.12",
+      "version_code": 13,
+      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.12/Herdr-Mobile.apk.bin",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.12/Herdr-Mobile.apk.bin",
+      "bytes": 32753078,
+      "sha256": "9cb03a5f987686d94b0f569eb042977b26ed892f23d3f8b54e845c955f164183"
     },
     "ios": {
-      "version": "1.0.11",
-      "build": 12,
+      "version": "1.0.12",
+      "build": 13,
       "label": "查看 iOS 安装方式",
       "url": "",
       "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
