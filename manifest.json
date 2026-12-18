@@ -1,72 +1,72 @@
 {
   "name": "Herdr Mobile",
-  "version": "1.0.3",
-  "version_code": 4,
-  "release_title": "Herdr Mobile v1.0.3",
-  "release_notes": "v1.0.3：断线检测 45s→10s、网络切换立即重连、退避封顶 8s，修复慢网心跳帧插入导致断连；新增 Agent 全局搜索、按最近活动排序、筛选记忆、每行活动时长、「需要你」一键批准安全项、新建最近任务模板；首页加载骨架、终端冷启动首帧加速与轮询省电。",
-  "commit": "c9ef80d",
-  "updated_at": "2026-12-18 20:07:38 +0800",
+  "version": "1.0.4",
+  "version_code": 5,
+  "release_title": "Herdr Mobile v1.0.4",
+  "release_notes": "v1.0.4：全面修复 Android 应用内自动升级（ACTION_VIEW + ContentProvider 适配 Android 14/15、授权引导与返回自动续装、失败重试与浏览器兜底、放宽 Wi-Fi 预下载判断、首页与设置实时同步）；新增各 Agent 卡片与终端顶栏「仓库 · 分支」Git 徽章与按分支搜索；整体放大移动端字号、修复暗黑模式「全部」筛选晃眼与设置页底部安全区。",
+  "commit": "aa625ad",
+  "updated_at": "2026-12-18 20:55:20 +0800",
   "apk": {
-    "filename": "Herdr-Mobile-1.0.3-b4.apk",
+    "filename": "Herdr-Mobile-1.0.4-b5.apk",
     "asset_name": "Herdr-Mobile.apk",
-    "bytes": 32734810,
+    "bytes": 32738418,
     "mib": 31.22,
-    "sha256": "e595b4c126656ce99332d1819a10b3fe8e4c77f5c5c80770ca285f6070b3dea2",
-    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.3/Herdr-Mobile.apk.bin",
+    "sha256": "94d4394e7cf16d18499096f153c1771017a51d84158d9dddf7f6acff95f57e33",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.4/Herdr-Mobile.apk.bin",
     "github_url": "",
-    "release_title": "Herdr Mobile v1.0.3",
-    "release_notes": "v1.0.3：断线检测 45s→10s、网络切换立即重连、退避封顶 8s，修复慢网心跳帧插入导致断连；新增 Agent 全局搜索、按最近活动排序、筛选记忆、每行活动时长、「需要你」一键批准安全项、新建最近任务模板；首页加载骨架、终端冷启动首帧加速与轮询省电。",
-    "notes": "v1.0.3：断线检测 45s→10s、网络切换立即重连、退避封顶 8s，修复慢网心跳帧插入导致断连；新增 Agent 全局搜索、按最近活动排序、筛选记忆、每行活动时长、「需要你」一键批准安全项、新建最近任务模板；首页加载骨架、终端冷启动首帧加速与轮询省电。",
+    "release_title": "Herdr Mobile v1.0.4",
+    "release_notes": "v1.0.4：全面修复 Android 应用内自动升级（ACTION_VIEW + ContentProvider 适配 Android 14/15、授权引导与返回自动续装、失败重试与浏览器兜底、放宽 Wi-Fi 预下载判断、首页与设置实时同步）；新增各 Agent 卡片与终端顶栏「仓库 · 分支」Git 徽章与按分支搜索；整体放大移动端字号、修复暗黑模式「全部」筛选晃眼与设置页底部安全区。",
+    "notes": "v1.0.4：全面修复 Android 应用内自动升级（ACTION_VIEW + ContentProvider 适配 Android 14/15、授权引导与返回自动续装、失败重试与浏览器兜底、放宽 Wi-Fi 预下载判断、首页与设置实时同步）；新增各 Agent 卡片与终端顶栏「仓库 · 分支」Git 徽章与按分支搜索；整体放大移动端字号、修复暗黑模式「全部」筛选晃眼与设置页底部安全区。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.3/b4/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.4/b5/part-00.bin",
         "bytes": 8388608,
-        "sha256": "6206ea8474dbf9be16e2d11ed2f58c4da2d91b4921ebd2b6d2c373f320306e06"
+        "sha256": "2b4a67098adb1e3638914bcb0c2aee8aa466ce6f9ea41df9b2ec796b2178dd37"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.3/b4/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.4/b5/part-01.bin",
         "bytes": 8388608,
-        "sha256": "900723de8d6019d047795595465ac74013e45f47a0152ed7d864b10062d05111"
+        "sha256": "03e1753b24722e63a888bb97ea00906756842f08fdea078caf1684b99fe8be73"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.3/b4/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.4/b5/part-02.bin",
         "bytes": 8388608,
-        "sha256": "e5a2ce3e64e85930a153b70bbca2accde7baf4fd58fc826abf4c40ec038b1e07"
+        "sha256": "b4ad5239246abcc2ab51978b5338fc2b4ff6c8bd2bcb61bedc740189d32a5270"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.3/b4/part-03.bin",
-        "bytes": 7568986,
-        "sha256": "fe044e0a94753a153722c9581abf5d551f361244839698772482d853f9d09f6e"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.4/b5/part-03.bin",
+        "bytes": 7572594,
+        "sha256": "cac97c5b8763964b0965598db7e87e78b79de5576e9d32e9d574e70d3c736af6"
       }
     ]
   },
   "companion": {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "latest_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json",
     "latest_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json.sig",
-    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.3/latest.json",
-    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.3/latest.json.sig",
+    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.4/latest.json",
+    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.4/latest.json.sig",
     "latest_apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/Herdr-Mobile.apk.bin",
     "assets": [
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.3/herdr-mobile-macos-arm64",
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.3/herdr-mobile-macos-amd64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.4/herdr-mobile-macos-arm64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.4/herdr-mobile-macos-amd64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-arm64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-amd64"
     ]
   },
   "platforms": {
     "android": {
-      "filename": "Herdr-Mobile-1.0.3-b4.apk",
-      "version": "1.0.3",
-      "version_code": 4,
-      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.3/Herdr-Mobile.apk.bin",
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.3/Herdr-Mobile.apk.bin",
-      "bytes": 32734810,
-      "sha256": "e595b4c126656ce99332d1819a10b3fe8e4c77f5c5c80770ca285f6070b3dea2"
+      "filename": "Herdr-Mobile-1.0.4-b5.apk",
+      "version": "1.0.4",
+      "version_code": 5,
+      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.4/Herdr-Mobile.apk.bin",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.4/Herdr-Mobile.apk.bin",
+      "bytes": 32738418,
+      "sha256": "94d4394e7cf16d18499096f153c1771017a51d84158d9dddf7f6acff95f57e33"
     },
     "ios": {
-      "version": "1.0.3",
-      "build": 4,
+      "version": "1.0.4",
+      "build": 5,
       "label": "查看 iOS 安装方式",
       "url": "",
       "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
