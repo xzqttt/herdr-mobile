@@ -1,72 +1,72 @@
 {
   "name": "Herdr Mobile",
-  "version": "1.0.9",
-  "version_code": 10,
-  "release_title": "Herdr Mobile v1.0.9",
-  "release_notes": "v1.0.9：\n1. 连接稳定性、后台保活与实时同步：Android 后台保活持有 WifiLock、系统返回转后台、网络能力与 Doze 退出自动探测恢复，Companion 桥接心跳与非阻塞写入防卡死，前端增加请求超时、唤醒隧道重置、20s Git 并发节流与主机指标 4s 刷新。\n2. 输入框附件气泡：上传图片与文件以不可编辑气泡展示并支持点击预览或单独移除，发送失败自动恢复草稿与附件，不再在输入框裸露文件路径。\n3. Git 分支提交历史与 diff：点击分支徽标或菜单即可切换“变更/提交历史”标签，支持分页浏览历史 commit 与展开提交 diff 详情。\n4. 最新 CLI 深度适配：优化 Antigravity CLI (1.6.0)、OMP (19.7.1)、Claude Code (2.1.351)、Codex (0.177.4) 与 Pi (1.10.0) 工具步骤、菜单审批、动态标题与“继续上次会话”启动支持。",
-  "commit": "ce70fdf",
-  "updated_at": "2026-12-19 06:15:19 +0800",
+  "version": "1.0.10",
+  "version_code": 11,
+  "release_title": "Herdr Mobile v1.0.10",
+  "release_notes": "v1.0.10：\n1. 环境光自适应护眼与硬件背光控制：默认开启「光感护眼 (自动)」，读取手机光线传感器并结合迟滞防抖，关灯全黑时自动切暗色、将窗口硬件背光压低至 0.5% 并叠加极暗暖色护眼幕；强光环境下自动切换高对比浅色主题与系统亮度。\n2. 低眩光 OLED 暗色视觉优化：全面压暗暗色模式背景、卡片与文字对比度，清除弹窗与切换开关处硬编码刺眼亮白色，并补齐 Chat 设置及视频弹窗护眼遮罩。\n3. 快捷切换：首页月亮按钮与「设置 › 外观」均支持实时查看环境照度并一键切换自动/关/柔和/深度/极暗五档。",
+  "commit": "78fcb75",
+  "updated_at": "2026-12-19 06:28:11 +0800",
   "apk": {
-    "filename": "Herdr-Mobile-1.0.9-b10.apk",
+    "filename": "Herdr-Mobile-1.0.10-b11.apk",
     "asset_name": "Herdr-Mobile.apk",
-    "bytes": 32759098,
-    "mib": 31.24,
-    "sha256": "2dee052475f2637ea5a9956d9903d55cd1388c3080afcf508744d6d2d054dbf0",
-    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.9/Herdr-Mobile.apk.bin",
+    "bytes": 32763466,
+    "mib": 31.25,
+    "sha256": "0d38ef998047e8b32f9020d94313b8351f0a5b262e541fe47f5bafdb0404ae2f",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/Herdr-Mobile.apk.bin",
     "github_url": "",
-    "release_title": "Herdr Mobile v1.0.9",
-    "release_notes": "v1.0.9：\n1. 连接稳定性、后台保活与实时同步：Android 后台保活持有 WifiLock、系统返回转后台、网络能力与 Doze 退出自动探测恢复，Companion 桥接心跳与非阻塞写入防卡死，前端增加请求超时、唤醒隧道重置、20s Git 并发节流与主机指标 4s 刷新。\n2. 输入框附件气泡：上传图片与文件以不可编辑气泡展示并支持点击预览或单独移除，发送失败自动恢复草稿与附件，不再在输入框裸露文件路径。\n3. Git 分支提交历史与 diff：点击分支徽标或菜单即可切换“变更/提交历史”标签，支持分页浏览历史 commit 与展开提交 diff 详情。\n4. 最新 CLI 深度适配：优化 Antigravity CLI (1.6.0)、OMP (19.7.1)、Claude Code (2.1.351)、Codex (0.177.4) 与 Pi (1.10.0) 工具步骤、菜单审批、动态标题与“继续上次会话”启动支持。",
-    "notes": "v1.0.9：\n1. 连接稳定性、后台保活与实时同步：Android 后台保活持有 WifiLock、系统返回转后台、网络能力与 Doze 退出自动探测恢复，Companion 桥接心跳与非阻塞写入防卡死，前端增加请求超时、唤醒隧道重置、20s Git 并发节流与主机指标 4s 刷新。\n2. 输入框附件气泡：上传图片与文件以不可编辑气泡展示并支持点击预览或单独移除，发送失败自动恢复草稿与附件，不再在输入框裸露文件路径。\n3. Git 分支提交历史与 diff：点击分支徽标或菜单即可切换“变更/提交历史”标签，支持分页浏览历史 commit 与展开提交 diff 详情。\n4. 最新 CLI 深度适配：优化 Antigravity CLI (1.6.0)、OMP (19.7.1)、Claude Code (2.1.351)、Codex (0.177.4) 与 Pi (1.10.0) 工具步骤、菜单审批、动态标题与“继续上次会话”启动支持。",
+    "release_title": "Herdr Mobile v1.0.10",
+    "release_notes": "v1.0.10：\n1. 环境光自适应护眼与硬件背光控制：默认开启「光感护眼 (自动)」，读取手机光线传感器并结合迟滞防抖，关灯全黑时自动切暗色、将窗口硬件背光压低至 0.5% 并叠加极暗暖色护眼幕；强光环境下自动切换高对比浅色主题与系统亮度。\n2. 低眩光 OLED 暗色视觉优化：全面压暗暗色模式背景、卡片与文字对比度，清除弹窗与切换开关处硬编码刺眼亮白色，并补齐 Chat 设置及视频弹窗护眼遮罩。\n3. 快捷切换：首页月亮按钮与「设置 › 外观」均支持实时查看环境照度并一键切换自动/关/柔和/深度/极暗五档。",
+    "notes": "v1.0.10：\n1. 环境光自适应护眼与硬件背光控制：默认开启「光感护眼 (自动)」，读取手机光线传感器并结合迟滞防抖，关灯全黑时自动切暗色、将窗口硬件背光压低至 0.5% 并叠加极暗暖色护眼幕；强光环境下自动切换高对比浅色主题与系统亮度。\n2. 低眩光 OLED 暗色视觉优化：全面压暗暗色模式背景、卡片与文字对比度，清除弹窗与切换开关处硬编码刺眼亮白色，并补齐 Chat 设置及视频弹窗护眼遮罩。\n3. 快捷切换：首页月亮按钮与「设置 › 外观」均支持实时查看环境照度并一键切换自动/关/柔和/深度/极暗五档。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.9/b10/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.10/b11/part-00.bin",
         "bytes": 8388608,
-        "sha256": "d6fc92dfa48e3f11985c253f2ca1c22d6ed6d66eb7246057bf4cf9e8ccaa08e7"
+        "sha256": "3d33a66d9b98589b3f035e7bffd89212e98b97f1d22cc20dbbd84ebdbe3d4b40"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.9/b10/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.10/b11/part-01.bin",
         "bytes": 8388608,
-        "sha256": "abfd95a4c25c1ee39bc85baaeda20c4d93cd45d49e17ad87e559a2ab0eff95ce"
+        "sha256": "5826b0053150e0985fc0c77788a84602b0d8566b3b7d15e807b695f40b1e465c"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.9/b10/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.10/b11/part-02.bin",
         "bytes": 8388608,
-        "sha256": "04c762b3e16765231bc7cc27e7c1ddc3fdd424da15753a608b3476ef90cc03f0"
+        "sha256": "3287d3802a65f7046f8df0822c6a137e98aa2d29a13b56e0f0aa9444dc1f9636"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.9/b10/part-03.bin",
-        "bytes": 7593274,
-        "sha256": "6d3dd5d108775b3f2bb40f1cf53443202b8e264de2473c7826a8fefaffd4f1ea"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.10/b11/part-03.bin",
+        "bytes": 7597642,
+        "sha256": "d6008e1567ea33e3ca3f2eff18e108c498011dfc71d65d012e70f8f5913676b2"
       }
     ]
   },
   "companion": {
-    "version": "1.0.9",
+    "version": "1.0.10",
     "latest_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json",
     "latest_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json.sig",
-    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.9/latest.json",
-    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.9/latest.json.sig",
+    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/latest.json",
+    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/latest.json.sig",
     "latest_apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/Herdr-Mobile.apk.bin",
     "assets": [
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.9/herdr-mobile-macos-arm64",
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.9/herdr-mobile-macos-amd64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/herdr-mobile-macos-arm64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/herdr-mobile-macos-amd64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-arm64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-amd64"
     ]
   },
   "platforms": {
     "android": {
-      "filename": "Herdr-Mobile-1.0.9-b10.apk",
-      "version": "1.0.9",
-      "version_code": 10,
-      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.9/Herdr-Mobile.apk.bin",
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.9/Herdr-Mobile.apk.bin",
-      "bytes": 32759098,
-      "sha256": "2dee052475f2637ea5a9956d9903d55cd1388c3080afcf508744d6d2d054dbf0"
+      "filename": "Herdr-Mobile-1.0.10-b11.apk",
+      "version": "1.0.10",
+      "version_code": 11,
+      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/Herdr-Mobile.apk.bin",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/Herdr-Mobile.apk.bin",
+      "bytes": 32763466,
+      "sha256": "0d38ef998047e8b32f9020d94313b8351f0a5b262e541fe47f5bafdb0404ae2f"
     },
     "ios": {
-      "version": "1.0.9",
-      "build": 10,
+      "version": "1.0.10",
+      "build": 11,
       "label": "查看 iOS 安装方式",
       "url": "",
       "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
