@@ -1,0 +1,51 @@
+{
+  "name": "Herdr Mobile",
+  "version": "1.0.0",
+  "version_code": 1,
+  "commit": "a263248",
+  "updated_at": "2026-12-18 11:52:23 +0800",
+  "apk": {
+    "filename": "Herdr-Mobile-1.0.0-b1.apk",
+    "asset_name": "Herdr-Mobile.apk",
+    "bytes": 32752378,
+    "mib": 31.24,
+    "sha256": "1b47bfe5ae7b01a814720b1e81228e9f7a8ca0c6a6a4f54f5ac7a3b1d98b6548",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.0/Herdr-Mobile.apk.bin",
+    "github_url": "",
+    "notes": "v1.0.0：独立品牌与自有包名（com.xzqttt.herdrmobile）；自有图标与官网；自有 TOS 更新通道（签名清单）；仅保留 iOS + Android 客户端；TailPocket 依赖本地私有化。",
+    "chunks": [
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.0/b1/part-00.bin",
+        "bytes": 15728640,
+        "sha256": "d295ee7ff31161ca4dd224cb733e621f119a40661f16105ac876b2154efd889e"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.0/b1/part-01.bin",
+        "bytes": 15728640,
+        "sha256": "354a6c7f8945f256e88b4065e4c42d876097840c29ec2008a2e86f79d7202250"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.0/b1/part-02.bin",
+        "bytes": 1295098,
+        "sha256": "c60bcf5732168b14f4c3a51e9c8ac9ed119755f78bb0a93e2cee37a684a7299f"
+      }
+    ]
+  },
+  "platforms": {
+    "android": {
+      "filename": "Herdr-Mobile-1.0.0-b1.apk",
+      "version": "1.0.0",
+      "version_code": 1,
+      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.0/Herdr-Mobile.apk.bin",
+      "bytes": 32752378,
+      "sha256": "1b47bfe5ae7b01a814720b1e81228e9f7a8ca0c6a6a4f54f5ac7a3b1d98b6548"
+    },
+    "ios": {
+      "version": "1.0.0",
+      "build": 1,
+      "label": "查看 iOS 安装方式",
+      "url": "",
+      "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
+    }
+  }
+}

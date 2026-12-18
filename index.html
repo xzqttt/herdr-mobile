@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Herdr Mobile</title>
+  <meta name="description" content="Herdr Mobile：在手机上使用电脑上运行的 Herdr agent，支持 Android 与 iOS。">
+  <meta name="theme-color" content="#6C5CE7">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236C5CE7'/%3E%3Cstop offset='.55' stop-color='%23A855F7'/%3E%3Cstop offset='1' stop-color='%23FF3D8B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1024' height='1024' rx='208' fill='url(%23g)'/%3E%3Cpath d='M280 392 500 512 280 632' fill='none' stroke='%23fff' stroke-width='104' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M568 632h176' stroke='%23CCFF33' stroke-width='104' stroke-linecap='round'/%3E%3Cpath d='M744 232l-42 120h78l-90 142 26-100h-74z' fill='%23CCFF33'/%3E%3C/svg%3E">
+  <style>
+    :root{color-scheme:dark}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;color:#f7f4ff;background:radial-gradient(ellipse 80% 60% at 80% 0%,rgba(255,61,139,.3),transparent 60%),radial-gradient(ellipse 70% 55% at 10% 0%,rgba(108,92,231,.4),transparent 62%),#09070f;font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+    main{width:min(100%,440px);text-align:center}
+    .icon{width:88px;height:88px;border-radius:24px;box-shadow:0 18px 44px rgba(108,92,231,.4)}
+    h1{margin:20px 0 8px;font-size:32px;letter-spacing:-.04em}
+    p{margin:0;color:#b9b1d6;font-size:15px}
+    .meta{margin-top:10px;font-size:13px;color:#9b93bb}
+    .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;margin-top:28px;border:0;border-radius:16px;background:linear-gradient(100deg,#ccff33,#9dff5c);color:#140b26;font:800 16px/1 inherit;cursor:pointer;text-decoration:none}
+    .btn:hover{filter:brightness(1.05)}
+    .btn:disabled{opacity:.6;cursor:wait}
+    .secondary{display:block;margin-top:12px;color:#b9b1d6;font-size:14px;text-decoration:none}
+    .secondary:hover{color:#fff}
+    .progress{display:none;margin-top:14px;font-size:13px;color:#b9b1d6}
+    .bar{height:6px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin-bottom:8px}
+    .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8b7bff,#ff5c9f)}
+    footer{margin-top:32px;font-size:12px;color:#7d759c}
+    footer a{color:#9b93bb;text-decoration:none}
+    footer a:hover{color:#fff}
+  </style>
+</head>
+<body>
+<main>
+  <svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6C5CE7"/><stop offset=".55" stop-color="#A855F7"/><stop offset="1" stop-color="#FF3D8B"/></linearGradient></defs><rect x="64" y="64" width="896" height="896" rx="208" fill="url(#bg)"/><path d="M280 392 500 512 280 632" fill="none" stroke="#fff" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/><path d="M568 632h176" stroke="#CCFF33" stroke-width="104" stroke-linecap="round"/><path d="M744 232l-42 120h78l-90 142 26-100h-74z" fill="#CCFF33"/></svg>
+  <h1>Herdr Mobile</h1>
+  <p>在手机上连接你的电脑，随时查看并回应正在运行的 Herdr agent。端到端加密，免 SSH、免中转服务器。</p>
+  <div class="meta" id="meta">仅支持 Android 与 iOS</div>
+
+  <button class="btn" id="download" disabled>准备下载…</button>
+  <a class="secondary" id="ios" href="https://github.com/xzqttt/herdr-mobile-client/blob/main/app/ios/README.md" target="_blank" rel="noopener">iOS 安装说明</a>
+  <div class="progress" id="progress">
+    <div class="bar"><i id="fill"></i></div>
+    <div id="ptext"></div>
+  </div>
+
+  <footer><a href="privacy.html">隐私说明</a> · 私有自维护版本</footer>
+</main>
+
+<script>
+(function () {
+  const btn = document.getElementById('download');
+  const meta = document.getElementById('meta');
+  const progress = document.getElementById('progress');
+  const fill = document.getElementById('fill');
+  const ptext = document.getElementById('ptext');
+  let manifest = null;
+
+  async function sha256Hex(buf) {
+    const d = await crypto.subtle.digest('SHA-256', buf);
+    return Array.from(new Uint8Array(d)).map(b => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  fetch('manifest.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(r => r.ok ? r.json() : null)
+    .then(data => {
+      if (!data || !data.apk) return;
+      manifest = data;
+      meta.textContent = 'Android v' + data.version + (data.version_code ? ' (Build ' + data.version_code + ')' : '') + ' · iOS 支持';
+      btn.disabled = false;
+      btn.textContent = '下载 Android APK';
+    })
+    .catch(() => { btn.textContent = '加载版本信息失败'; });
+
+  btn.addEventListener('click', async () => {
+    const apk = manifest && manifest.apk;
+    if (!apk) return;
+    const chunks = apk.chunks || [];
+    if (!chunks.length) { if (apk.tos_url) location.href = apk.tos_url; return; }
+    btn.disabled = true;
+    progress.style.display = 'block';
+    const results = new Array(chunks.length);
+    const loaded = new Array(chunks.length).fill(0);
+    const total = apk.bytes;
+    const started = performance.now();
+    const render = () => {
+      const done = loaded.reduce((a, b) => a + b, 0);
+      const pct = Math.min(100, done * 100 / total);
+      const sec = Math.max(0.1, (performance.now() - started) / 1000);
+      fill.style.width = pct.toFixed(1) + '%';
+      ptext.textContent = (done / 1048576).toFixed(1) + ' / ' + (total / 1048576).toFixed(1) + ' MiB (' + pct.toFixed(0) + '%) · ' + ((done / 1048576) / sec).toFixed(2) + ' MiB/s';
+    };
+    let cursor = 0;
+    async function worker() {
+      while (cursor < chunks.length) {
+        const idx = cursor++;
+        const c = chunks[idx];
+        for (let attempt = 1; ; attempt++) {
+          try {
+            const resp = await fetch(c.path + (c.path.includes('?') ? '&' : '?') + 'v=' + String(c.sha256 || '').slice(0, 12), { cache: 'force-cache' });
+            if (!resp.ok) throw new Error('HTTP ' + resp.status);
+            const buf = await resp.arrayBuffer();
+            loaded[idx] = buf.byteLength;
+            render();
+            if (c.sha256 && crypto && crypto.subtle && await sha256Hex(buf) !== c.sha256) throw new Error('分片校验不匹配');
+            results[idx] = buf;
+            break;
+          } catch (e) {
+            if (attempt >= 3) throw e;
+            await new Promise(r => setTimeout(r, 400 * attempt));
+          }
+        }
+      }
+    }
+    try {
+      const pool = [];
+      for (let i = 0; i < Math.min(6, chunks.length); i++) pool.push(worker());
+      await Promise.all(pool);
+      ptext.textContent = '校验通过，正在保存…';
+      const blob = new Blob(results, { type: 'application/vnd.android.package-archive' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = apk.filename || 'Herdr-Mobile.apk';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+      btn.disabled = false;
+      btn.textContent = '下载完成，点击可重新下载';
+    } catch (e) {
+      ptext.textContent = '下载失败：' + e.message;
+      btn.disabled = false;
+      btn.textContent = '重新下载 Android APK';
+    }
+  });
+})();
+</script>
+</body>
+</html>
