@@ -1,48 +1,72 @@
 {
   "name": "Herdr Mobile",
-  "version": "1.0.1",
-  "version_code": 2,
-  "commit": "c6c38b1",
-  "updated_at": "2026-12-18 12:38:06 +0800",
+  "version": "1.0.2",
+  "version_code": 3,
+  "release_title": "Herdr Mobile v1.0.2",
+  "release_notes": "v1.0.2：新增 Android 应用内 4 线程分片高速自动升级（TOS 主通道 + GitHub Pages 备通道、SHA-256 校验、Wi-Fi 静默预下载与权限跨重启续装）；优化首页紧凑仪表盘、单行 TUI 输入条，并新增本机与远端服务器健康检查及受控重启。",
+  "commit": "a23c9f9",
+  "updated_at": "2026-12-18 19:23:34 +0800",
   "apk": {
-    "filename": "Herdr-Mobile-1.0.1-b2.apk",
+    "filename": "Herdr-Mobile-1.0.2-b3.apk",
     "asset_name": "Herdr-Mobile.apk",
-    "bytes": 32752406,
-    "mib": 31.24,
-    "sha256": "a1bda2d737e06924eafc03149708a7dcfab50087003a869bf1a3826de2558197",
-    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.1/Herdr-Mobile.apk.bin",
+    "bytes": 32729690,
+    "mib": 31.21,
+    "sha256": "ee16fd54f87c580d155dbbe67fb7125773c489946e31ae17dffc16fee7d3fd6c",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.2/Herdr-Mobile.apk.bin",
     "github_url": "",
-    "notes": "v1.0.1：终端路径识别补齐 .html/.htm/.xhtml，手机端可直接下划线点击打开 HTML 看板/报告；同步聊天文件卡片对 .xhtml 的识别。",
+    "release_title": "Herdr Mobile v1.0.2",
+    "release_notes": "v1.0.2：新增 Android 应用内 4 线程分片高速自动升级（TOS 主通道 + GitHub Pages 备通道、SHA-256 校验、Wi-Fi 静默预下载与权限跨重启续装）；优化首页紧凑仪表盘、单行 TUI 输入条，并新增本机与远端服务器健康检查及受控重启。",
+    "notes": "v1.0.2：新增 Android 应用内 4 线程分片高速自动升级（TOS 主通道 + GitHub Pages 备通道、SHA-256 校验、Wi-Fi 静默预下载与权限跨重启续装）；优化首页紧凑仪表盘、单行 TUI 输入条，并新增本机与远端服务器健康检查及受控重启。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.1/b2/part-00.bin",
-        "bytes": 15728640,
-        "sha256": "d295ee7ff31161ca4dd224cb733e621f119a40661f16105ac876b2154efd889e"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.2/b3/part-00.bin",
+        "bytes": 8388608,
+        "sha256": "6206ea8474dbf9be16e2d11ed2f58c4da2d91b4921ebd2b6d2c373f320306e06"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.1/b2/part-01.bin",
-        "bytes": 15728640,
-        "sha256": "8698680196bffd3fbea19c8f69361acd3ca454d71bba0c8c2ea2641a2d8ccf35"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.2/b3/part-01.bin",
+        "bytes": 8388608,
+        "sha256": "900723de8d6019d047795595465ac74013e45f47a0152ed7d864b10062d05111"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.1/b2/part-02.bin",
-        "bytes": 1295126,
-        "sha256": "7f28aa4b06b8ee8583ccb5067062a46c64641f4db6344d5bd4faa8d17b994a7b"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.2/b3/part-02.bin",
+        "bytes": 8388608,
+        "sha256": "e5a2ce3e64e85930a153b70bbca2accde7baf4fd58fc826abf4c40ec038b1e07"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.2/b3/part-03.bin",
+        "bytes": 7563866,
+        "sha256": "739e0fb770e87e3ac33040b80c9506721e55d7923b62118266eacb771f9adcc4"
       }
+    ]
+  },
+  "companion": {
+    "version": "1.0.2",
+    "latest_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json",
+    "latest_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json.sig",
+    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.2/latest.json",
+    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.2/latest.json.sig",
+    "latest_apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/Herdr-Mobile.apk.bin",
+    "assets": [
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.2/herdr-mobile-macos-arm64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.2/herdr-mobile-macos-amd64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-arm64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-amd64"
     ]
   },
   "platforms": {
     "android": {
-      "filename": "Herdr-Mobile-1.0.1-b2.apk",
-      "version": "1.0.1",
-      "version_code": 2,
-      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.1/Herdr-Mobile.apk.bin",
-      "bytes": 32752406,
-      "sha256": "a1bda2d737e06924eafc03149708a7dcfab50087003a869bf1a3826de2558197"
+      "filename": "Herdr-Mobile-1.0.2-b3.apk",
+      "version": "1.0.2",
+      "version_code": 3,
+      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.2/Herdr-Mobile.apk.bin",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.2/Herdr-Mobile.apk.bin",
+      "bytes": 32729690,
+      "sha256": "ee16fd54f87c580d155dbbe67fb7125773c489946e31ae17dffc16fee7d3fd6c"
     },
     "ios": {
-      "version": "1.0.1",
-      "build": 2,
+      "version": "1.0.2",
+      "build": 3,
       "label": "查看 iOS 安装方式",
       "url": "",
       "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
