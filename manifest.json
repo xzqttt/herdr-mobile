@@ -1,72 +1,72 @@
 {
   "name": "Herdr Mobile",
-  "version": "1.0.10",
-  "version_code": 11,
-  "release_title": "Herdr Mobile v1.0.10",
-  "release_notes": "v1.0.10：\n1. 环境光自适应护眼与硬件背光控制：默认开启「光感护眼 (自动)」，读取手机光线传感器并结合迟滞防抖，关灯全黑时自动切暗色、将窗口硬件背光压低至 0.5% 并叠加极暗暖色护眼幕；强光环境下自动切换高对比浅色主题与系统亮度。\n2. 低眩光 OLED 暗色视觉优化：全面压暗暗色模式背景、卡片与文字对比度，清除弹窗与切换开关处硬编码刺眼亮白色，并补齐 Chat 设置及视频弹窗护眼遮罩。\n3. 快捷切换：首页月亮按钮与「设置 › 外观」均支持实时查看环境照度并一键切换自动/关/柔和/深度/极暗五档。",
-  "commit": "78fcb75",
-  "updated_at": "2026-12-19 06:28:11 +0800",
+  "version": "1.0.11",
+  "version_code": 12,
+  "release_title": "Herdr Mobile v1.0.11",
+  "release_notes": "v1.0.11：\n1. 极速自动升级：前台 30 秒轻量检测与 Companion 重连秒触发，Wi-Fi/4G/5G 全网络自动分片高速下载并校验，下载完成自动拉起系统安装（后台完成发通知并在回到 App 时自动弹出）。\n2. 默认对话模式：打开 Agent 会话默认进入对话界面，随时可一键切回 TUI 终端并记住选择。\n3. 设置一屏极简：全部能力默认采用最佳配置（光感护眼自动、通知保活全开、自动更新全开），设置首页精简至 5 项一屏直达，低频项收拢至「更多设置」。",
+  "commit": "59f9c68",
+  "updated_at": "2026-12-19 06:53:42 +0800",
   "apk": {
-    "filename": "Herdr-Mobile-1.0.10-b11.apk",
+    "filename": "Herdr-Mobile-1.0.11-b12.apk",
     "asset_name": "Herdr-Mobile.apk",
-    "bytes": 32763466,
+    "bytes": 32770834,
     "mib": 31.25,
-    "sha256": "0d38ef998047e8b32f9020d94313b8351f0a5b262e541fe47f5bafdb0404ae2f",
-    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/Herdr-Mobile.apk.bin",
+    "sha256": "63d09a38398554c5a5262bf2b9d9f3c851111f1a0238ad52ffd0abe6748775e5",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/Herdr-Mobile.apk.bin",
     "github_url": "",
-    "release_title": "Herdr Mobile v1.0.10",
-    "release_notes": "v1.0.10：\n1. 环境光自适应护眼与硬件背光控制：默认开启「光感护眼 (自动)」，读取手机光线传感器并结合迟滞防抖，关灯全黑时自动切暗色、将窗口硬件背光压低至 0.5% 并叠加极暗暖色护眼幕；强光环境下自动切换高对比浅色主题与系统亮度。\n2. 低眩光 OLED 暗色视觉优化：全面压暗暗色模式背景、卡片与文字对比度，清除弹窗与切换开关处硬编码刺眼亮白色，并补齐 Chat 设置及视频弹窗护眼遮罩。\n3. 快捷切换：首页月亮按钮与「设置 › 外观」均支持实时查看环境照度并一键切换自动/关/柔和/深度/极暗五档。",
-    "notes": "v1.0.10：\n1. 环境光自适应护眼与硬件背光控制：默认开启「光感护眼 (自动)」，读取手机光线传感器并结合迟滞防抖，关灯全黑时自动切暗色、将窗口硬件背光压低至 0.5% 并叠加极暗暖色护眼幕；强光环境下自动切换高对比浅色主题与系统亮度。\n2. 低眩光 OLED 暗色视觉优化：全面压暗暗色模式背景、卡片与文字对比度，清除弹窗与切换开关处硬编码刺眼亮白色，并补齐 Chat 设置及视频弹窗护眼遮罩。\n3. 快捷切换：首页月亮按钮与「设置 › 外观」均支持实时查看环境照度并一键切换自动/关/柔和/深度/极暗五档。",
+    "release_title": "Herdr Mobile v1.0.11",
+    "release_notes": "v1.0.11：\n1. 极速自动升级：前台 30 秒轻量检测与 Companion 重连秒触发，Wi-Fi/4G/5G 全网络自动分片高速下载并校验，下载完成自动拉起系统安装（后台完成发通知并在回到 App 时自动弹出）。\n2. 默认对话模式：打开 Agent 会话默认进入对话界面，随时可一键切回 TUI 终端并记住选择。\n3. 设置一屏极简：全部能力默认采用最佳配置（光感护眼自动、通知保活全开、自动更新全开），设置首页精简至 5 项一屏直达，低频项收拢至「更多设置」。",
+    "notes": "v1.0.11：\n1. 极速自动升级：前台 30 秒轻量检测与 Companion 重连秒触发，Wi-Fi/4G/5G 全网络自动分片高速下载并校验，下载完成自动拉起系统安装（后台完成发通知并在回到 App 时自动弹出）。\n2. 默认对话模式：打开 Agent 会话默认进入对话界面，随时可一键切回 TUI 终端并记住选择。\n3. 设置一屏极简：全部能力默认采用最佳配置（光感护眼自动、通知保活全开、自动更新全开），设置首页精简至 5 项一屏直达，低频项收拢至「更多设置」。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.10/b11/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.11/b12/part-00.bin",
         "bytes": 8388608,
-        "sha256": "3d33a66d9b98589b3f035e7bffd89212e98b97f1d22cc20dbbd84ebdbe3d4b40"
+        "sha256": "67d0210017ab817db5769f284e348cc84adc361cd42a524ffe07470f1be231d9"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.10/b11/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.11/b12/part-01.bin",
         "bytes": 8388608,
-        "sha256": "5826b0053150e0985fc0c77788a84602b0d8566b3b7d15e807b695f40b1e465c"
+        "sha256": "7411284b919682ab6853e4da92400af8926f38408759cbf6a1d19adaa67b1c35"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.10/b11/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.11/b12/part-02.bin",
         "bytes": 8388608,
-        "sha256": "3287d3802a65f7046f8df0822c6a137e98aa2d29a13b56e0f0aa9444dc1f9636"
+        "sha256": "26ae229348d8f9f789abd2d42bbd24f4fa48b97740de172728ef9931654b7307"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.10/b11/part-03.bin",
-        "bytes": 7597642,
-        "sha256": "d6008e1567ea33e3ca3f2eff18e108c498011dfc71d65d012e70f8f5913676b2"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.11/b12/part-03.bin",
+        "bytes": 7605010,
+        "sha256": "f5cf92a9a6009b10a41dbd07def866b5eaae0a09fb3efa887910c7cacce58fc4"
       }
     ]
   },
   "companion": {
-    "version": "1.0.10",
+    "version": "1.0.11",
     "latest_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json",
     "latest_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json.sig",
-    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/latest.json",
-    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/latest.json.sig",
+    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/latest.json",
+    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/latest.json.sig",
     "latest_apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/Herdr-Mobile.apk.bin",
     "assets": [
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/herdr-mobile-macos-arm64",
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/herdr-mobile-macos-amd64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/herdr-mobile-macos-arm64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/herdr-mobile-macos-amd64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-arm64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-amd64"
     ]
   },
   "platforms": {
     "android": {
-      "filename": "Herdr-Mobile-1.0.10-b11.apk",
-      "version": "1.0.10",
-      "version_code": 11,
-      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/Herdr-Mobile.apk.bin",
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.10/Herdr-Mobile.apk.bin",
-      "bytes": 32763466,
-      "sha256": "0d38ef998047e8b32f9020d94313b8351f0a5b262e541fe47f5bafdb0404ae2f"
+      "filename": "Herdr-Mobile-1.0.11-b12.apk",
+      "version": "1.0.11",
+      "version_code": 12,
+      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/Herdr-Mobile.apk.bin",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.11/Herdr-Mobile.apk.bin",
+      "bytes": 32770834,
+      "sha256": "63d09a38398554c5a5262bf2b9d9f3c851111f1a0238ad52ffd0abe6748775e5"
     },
     "ios": {
-      "version": "1.0.10",
-      "build": 11,
+      "version": "1.0.11",
+      "build": 12,
       "label": "查看 iOS 安装方式",
       "url": "",
       "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
