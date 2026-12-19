@@ -4,14 +4,14 @@
   "version_code": 19,
   "release_title": "Herdr Mobile v1.1.1",
   "release_notes": "v1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
-  "commit": "47bf407",
-  "updated_at": "2026-12-19 17:12:34 +0800",
+  "commit": "d00b049",
+  "updated_at": "2026-12-19 17:15:50 +0800",
   "apk": {
     "filename": "Herdr-Mobile-1.1.1-b19.apk",
     "asset_name": "Herdr-Mobile.apk",
-    "bytes": 29034404,
+    "bytes": 29034436,
     "mib": 27.69,
-    "sha256": "5ddbc0dfd4bd2c81587c22e3f6007311c405222e969a522b324008a3110f85f4",
+    "sha256": "f2c03ab46fe2b7dda9492013415c65e1b11303898e79e3f5534fcb6326d3f354",
     "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/Herdr-Mobile.apk.bin",
     "github_url": "",
     "release_title": "Herdr Mobile v1.1.1",
@@ -31,12 +31,12 @@
       {
         "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.1/b19/part-02.bin",
         "bytes": 8388608,
-        "sha256": "913375280663d6a8445405237c337f0f142c497bf51b1cd0cff42cb5ee803daa"
+        "sha256": "599faafe8f6d7ab8c1f5a87a5a76d234ee61ffc4979175979a67a010143ce794"
       },
       {
         "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.1/b19/part-03.bin",
-        "bytes": 3868580,
-        "sha256": "0b35d66838fdd8eebc06c280e7f2fa28c777552d8d8c4c63d62d6d5e790d0a1c"
+        "bytes": 3868612,
+        "sha256": "f77a8d5a6418422ae01c97f1d01b4daad6ce5db95f89e288596853363ccf1524"
       }
     ]
   },
@@ -61,8 +61,8 @@
       "version_code": 19,
       "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/Herdr-Mobile.apk.bin",
       "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/Herdr-Mobile.apk.bin",
-      "bytes": 29034404,
-      "sha256": "5ddbc0dfd4bd2c81587c22e3f6007311c405222e969a522b324008a3110f85f4"
+      "bytes": 29034436,
+      "sha256": "f2c03ab46fe2b7dda9492013415c65e1b11303898e79e3f5534fcb6326d3f354"
     },
     "ios": {
       "version": "1.1.1",
