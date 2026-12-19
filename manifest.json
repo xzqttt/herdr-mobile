@@ -1,72 +1,72 @@
 {
   "name": "Herdr Mobile",
-  "version": "1.1.1",
-  "version_code": 19,
-  "release_title": "Herdr Mobile v1.1.1",
-  "release_notes": "v1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
-  "commit": "d00b049",
-  "updated_at": "2026-12-19 17:15:50 +0800",
+  "version": "1.1.2",
+  "version_code": 20,
+  "release_title": "Herdr Mobile v1.1.2",
+  "release_notes": "v1.1.2：\n1. 全栈六边形模块化架构升级：按垂直业务领域全面重构 macOS 守护进程（9 大独立服务模块 + 统一子进程安全门禁）、移动端响应式状态层（16 个零循环依赖领域模块）与六大核心交互面板，提升复杂多会话与断网重连场景下的状态稳定性与响应一致性。\n2. Android 原生宿主插件化与分片自更新引擎拆分：引入有序生命周期注册与逆序回收机制，独立隔离网络感知、终端键盘、多语言、通知权限、文件传输及多线程 HTTP Range 分片校验安装引擎，100% 保留既有设备配对密钥与桌面快捷入口。\n\nv1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
+  "commit": "1843916",
+  "updated_at": "2026-12-19 19:00:43 +0800",
   "apk": {
-    "filename": "Herdr-Mobile-1.1.1-b19.apk",
+    "filename": "Herdr-Mobile-1.1.2-b20.apk",
     "asset_name": "Herdr-Mobile.apk",
-    "bytes": 29034436,
-    "mib": 27.69,
-    "sha256": "f2c03ab46fe2b7dda9492013415c65e1b11303898e79e3f5534fcb6326d3f354",
-    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/Herdr-Mobile.apk.bin",
+    "bytes": 28953164,
+    "mib": 27.61,
+    "sha256": "55d21900bfbd31c8dfa4bbf04553ca456e900d470274024c604e686a35cc66f2",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.2/Herdr-Mobile.apk.bin",
     "github_url": "",
-    "release_title": "Herdr Mobile v1.1.1",
-    "release_notes": "v1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
-    "notes": "v1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
+    "release_title": "Herdr Mobile v1.1.2",
+    "release_notes": "v1.1.2：\n1. 全栈六边形模块化架构升级：按垂直业务领域全面重构 macOS 守护进程（9 大独立服务模块 + 统一子进程安全门禁）、移动端响应式状态层（16 个零循环依赖领域模块）与六大核心交互面板，提升复杂多会话与断网重连场景下的状态稳定性与响应一致性。\n2. Android 原生宿主插件化与分片自更新引擎拆分：引入有序生命周期注册与逆序回收机制，独立隔离网络感知、终端键盘、多语言、通知权限、文件传输及多线程 HTTP Range 分片校验安装引擎，100% 保留既有设备配对密钥与桌面快捷入口。\n\nv1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
+    "notes": "v1.1.2：\n1. 全栈六边形模块化架构升级：按垂直业务领域全面重构 macOS 守护进程（9 大独立服务模块 + 统一子进程安全门禁）、移动端响应式状态层（16 个零循环依赖领域模块）与六大核心交互面板，提升复杂多会话与断网重连场景下的状态稳定性与响应一致性。\n2. Android 原生宿主插件化与分片自更新引擎拆分：引入有序生命周期注册与逆序回收机制，独立隔离网络感知、终端键盘、多语言、通知权限、文件传输及多线程 HTTP Range 分片校验安装引擎，100% 保留既有设备配对密钥与桌面快捷入口。\n\nv1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.1/b19/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.2/b20/part-00.bin",
         "bytes": 8388608,
-        "sha256": "dce751f622649a2d7f185545c2d83a9bf9f2950fa33ee745977cb2e307d2904e"
+        "sha256": "dcdbe9445563d008f3c6ed243ee723370e7afa61c6b773ecefe3ddcebb52e19c"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.1/b19/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.2/b20/part-01.bin",
         "bytes": 8388608,
-        "sha256": "610e3878faa0bf67ef6068678793f921ab6c3ad18c2dbff83ab51ba739ba9756"
+        "sha256": "d8b2256b42ad596e3b123bb08108177ccb9c0c128305df23b8cdd827187416fc"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.1/b19/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.2/b20/part-02.bin",
         "bytes": 8388608,
-        "sha256": "599faafe8f6d7ab8c1f5a87a5a76d234ee61ffc4979175979a67a010143ce794"
+        "sha256": "46cef4cf9193524735de12698e0344c9701fe9da2a62e12ffc7f8c55d71b6686"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.1/b19/part-03.bin",
-        "bytes": 3868612,
-        "sha256": "f77a8d5a6418422ae01c97f1d01b4daad6ce5db95f89e288596853363ccf1524"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.2/b20/part-03.bin",
+        "bytes": 3787340,
+        "sha256": "9fdfc4da019d8bcbbf861e99b96bc9aa831d8971c62fc5e8c423a6d40bbeb336"
       }
     ]
   },
   "companion": {
-    "version": "1.1.1",
+    "version": "1.1.2",
     "latest_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json",
     "latest_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json.sig",
-    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/latest.json",
-    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/latest.json.sig",
+    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.2/latest.json",
+    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.2/latest.json.sig",
     "latest_apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/Herdr-Mobile.apk.bin",
     "assets": [
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/herdr-mobile-macos-arm64",
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/herdr-mobile-macos-amd64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.2/herdr-mobile-macos-arm64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.2/herdr-mobile-macos-amd64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-arm64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-amd64"
     ]
   },
   "platforms": {
     "android": {
-      "filename": "Herdr-Mobile-1.1.1-b19.apk",
-      "version": "1.1.1",
-      "version_code": 19,
-      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/Herdr-Mobile.apk.bin",
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.1/Herdr-Mobile.apk.bin",
-      "bytes": 29034436,
-      "sha256": "f2c03ab46fe2b7dda9492013415c65e1b11303898e79e3f5534fcb6326d3f354"
+      "filename": "Herdr-Mobile-1.1.2-b20.apk",
+      "version": "1.1.2",
+      "version_code": 20,
+      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.2/Herdr-Mobile.apk.bin",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.2/Herdr-Mobile.apk.bin",
+      "bytes": 28953164,
+      "sha256": "55d21900bfbd31c8dfa4bbf04553ca456e900d470274024c604e686a35cc66f2"
     },
     "ios": {
-      "version": "1.1.1",
-      "build": 19,
+      "version": "1.1.2",
+      "build": 20,
       "label": "查看 iOS 安装方式",
       "url": "",
       "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
