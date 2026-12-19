@@ -1,72 +1,72 @@
 {
   "name": "Herdr Mobile",
-  "version": "1.1.3",
-  "version_code": 21,
-  "release_title": "Herdr Mobile v1.1.3",
-  "release_notes": "v1.1.3：\n1. RFC 8305 Happy Eyeballs v2 竞速漫游拨号：传输层落地局域网（250ms 领先）与自建中继并发竞速及多网卡全握手阶梯探测（150ms），异网或蜂窝移动网络下跳过私网黑洞的建连耗时从 10 秒缩短至约 260 毫秒（提速逾 30 倍）。\n2. 全链路切网瞬时自愈与防僵尸连接：Android 原生层精准识别 Wi-Fi/蜂窝网络句柄及 IP 变更并 0ms 瞬时切换新隧道；全面启用 Go 1.23 内核级 TCP 死连接探测（15s 保活适配运营商 CGNAT）、10s 建连握手看门狗、宿主机休眠唤醒即时重注册与 HTTP 旧隧道透明重拨。\n3. 跨重连消息幂等投递保护：客户端与守护进程协同支持 `terminal.send` 幂等键去重（10 分钟窗口），彻底杜绝弱网半开断连后重试导致的终端指令重复执行。\n\nv1.1.2：\n1. 全栈六边形模块化架构升级：按垂直业务领域全面重构 macOS 守护进程（9 大独立服务模块 + 统一子进程安全门禁）、移动端响应式状态层（16 个零循环依赖领域模块）与六大核心交互面板，提升复杂多会话与断网重连场景下的状态稳定性与响应一致性。\n2. Android 原生宿主插件化与分片自更新引擎拆分：引入有序生命周期注册与逆序回收机制，独立隔离网络感知、终端键盘、多语言、通知权限、文件传输及多线程 HTTP Range 分片校验安装引擎，100% 保留既有设备配对密钥与桌面快捷入口。\n\nv1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
-  "commit": "f6c8f7b",
-  "updated_at": "2026-12-19 19:17:36 +0800",
+  "version": "1.1.4",
+  "version_code": 22,
+  "release_title": "Herdr Mobile v1.1.4",
+  "release_notes": "v1.1.4：\n1. 安卓端后台长连接深度加固：前台保活服务内置 15 秒原生唤醒心跳循环（配 3 秒有界唤醒锁与 WifiLock 自动续持）驱动熄屏网络对账与超期重试；通知栏实时展示在线/重连状态并支持免开应用一键重连；空闲链路新增 15 秒客户端主动出向探针刷新运营商 NAT 映射；串行化隧道关闭与重拨生命周期消除句柄竞态；首页与连接设置页新增安卓省电限制一键放行引导。\n2. 纯本地「每日足迹」工作统计看板：底部主导航与设置页新增每日足迹视图，支持近 7/14 天交互式趋势柱状图按日回溯，一目了然展示发送指令（含语音与附件细分）、拍板解阻、完成交付、操控与在线守护时长及无感重连次数，并提供按项目空间、按 Agent 协同分布榜与当日脱敏动作时间线；统计数据 100% 仅保存在手机本地，支持一键清空。\n\nv1.1.3：\n1. RFC 8305 Happy Eyeballs v2 竞速漫游拨号：传输层落地局域网（250ms 领先）与自建中继并发竞速及多网卡全握手阶梯探测（150ms），异网或蜂窝移动网络下跳过私网黑洞的建连耗时从 10 秒缩短至约 260 毫秒（提速逾 30 倍）。\n2. 全链路切网瞬时自愈与防僵尸连接：Android 原生层精准识别 Wi-Fi/蜂窝网络句柄及 IP 变更并 0ms 瞬时切换新隧道；全面启用 Go 1.23 内核级 TCP 死连接探测（15s 保活适配运营商 CGNAT）、10s 建连握手看门狗、宿主机休眠唤醒即时重注册与 HTTP 旧隧道透明重拨。\n3. 跨重连消息幂等投递保护：客户端与守护进程协同支持 `terminal.send` 幂等键去重（10 分钟窗口），彻底杜绝弱网半开断连后重试导致的终端指令重复执行。\n\nv1.1.2：\n1. 全栈六边形模块化架构升级：按垂直业务领域全面重构 macOS 守护进程（9 大独立服务模块 + 统一子进程安全门禁）、移动端响应式状态层（16 个零循环依赖领域模块）与六大核心交互面板，提升复杂多会话与断网重连场景下的状态稳定性与响应一致性。\n2. Android 原生宿主插件化与分片自更新引擎拆分：引入有序生命周期注册与逆序回收机制，独立隔离网络感知、终端键盘、多语言、通知权限、文件传输及多线程 HTTP Range 分片校验安装引擎，100% 保留既有设备配对密钥与桌面快捷入口。\n\nv1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
+  "commit": "20bd481",
+  "updated_at": "2026-12-19 20:01:26 +0800",
   "apk": {
-    "filename": "Herdr-Mobile-1.1.3-b21.apk",
+    "filename": "Herdr-Mobile-1.1.4-b22.apk",
     "asset_name": "Herdr-Mobile.apk",
-    "bytes": 28965632,
-    "mib": 27.62,
-    "sha256": "1b3773db5337e2320d278418d75282c0909fddfa38e47aa2de63c0fc2dac2239",
-    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.3/Herdr-Mobile.apk.bin",
+    "bytes": 28983880,
+    "mib": 27.64,
+    "sha256": "9f90d17eba447e75679531072e32c97cc571eadb1806f6cde5f8bf3688841bec",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.4/Herdr-Mobile.apk.bin",
     "github_url": "",
-    "release_title": "Herdr Mobile v1.1.3",
-    "release_notes": "v1.1.3：\n1. RFC 8305 Happy Eyeballs v2 竞速漫游拨号：传输层落地局域网（250ms 领先）与自建中继并发竞速及多网卡全握手阶梯探测（150ms），异网或蜂窝移动网络下跳过私网黑洞的建连耗时从 10 秒缩短至约 260 毫秒（提速逾 30 倍）。\n2. 全链路切网瞬时自愈与防僵尸连接：Android 原生层精准识别 Wi-Fi/蜂窝网络句柄及 IP 变更并 0ms 瞬时切换新隧道；全面启用 Go 1.23 内核级 TCP 死连接探测（15s 保活适配运营商 CGNAT）、10s 建连握手看门狗、宿主机休眠唤醒即时重注册与 HTTP 旧隧道透明重拨。\n3. 跨重连消息幂等投递保护：客户端与守护进程协同支持 `terminal.send` 幂等键去重（10 分钟窗口），彻底杜绝弱网半开断连后重试导致的终端指令重复执行。\n\nv1.1.2：\n1. 全栈六边形模块化架构升级：按垂直业务领域全面重构 macOS 守护进程（9 大独立服务模块 + 统一子进程安全门禁）、移动端响应式状态层（16 个零循环依赖领域模块）与六大核心交互面板，提升复杂多会话与断网重连场景下的状态稳定性与响应一致性。\n2. Android 原生宿主插件化与分片自更新引擎拆分：引入有序生命周期注册与逆序回收机制，独立隔离网络感知、终端键盘、多语言、通知权限、文件传输及多线程 HTTP Range 分片校验安装引擎，100% 保留既有设备配对密钥与桌面快捷入口。\n\nv1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
-    "notes": "v1.1.3：\n1. RFC 8305 Happy Eyeballs v2 竞速漫游拨号：传输层落地局域网（250ms 领先）与自建中继并发竞速及多网卡全握手阶梯探测（150ms），异网或蜂窝移动网络下跳过私网黑洞的建连耗时从 10 秒缩短至约 260 毫秒（提速逾 30 倍）。\n2. 全链路切网瞬时自愈与防僵尸连接：Android 原生层精准识别 Wi-Fi/蜂窝网络句柄及 IP 变更并 0ms 瞬时切换新隧道；全面启用 Go 1.23 内核级 TCP 死连接探测（15s 保活适配运营商 CGNAT）、10s 建连握手看门狗、宿主机休眠唤醒即时重注册与 HTTP 旧隧道透明重拨。\n3. 跨重连消息幂等投递保护：客户端与守护进程协同支持 `terminal.send` 幂等键去重（10 分钟窗口），彻底杜绝弱网半开断连后重试导致的终端指令重复执行。\n\nv1.1.2：\n1. 全栈六边形模块化架构升级：按垂直业务领域全面重构 macOS 守护进程（9 大独立服务模块 + 统一子进程安全门禁）、移动端响应式状态层（16 个零循环依赖领域模块）与六大核心交互面板，提升复杂多会话与断网重连场景下的状态稳定性与响应一致性。\n2. Android 原生宿主插件化与分片自更新引擎拆分：引入有序生命周期注册与逆序回收机制，独立隔离网络感知、终端键盘、多语言、通知权限、文件传输及多线程 HTTP Range 分片校验安装引擎，100% 保留既有设备配对密钥与桌面快捷入口。\n\nv1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
+    "release_title": "Herdr Mobile v1.1.4",
+    "release_notes": "v1.1.4：\n1. 安卓端后台长连接深度加固：前台保活服务内置 15 秒原生唤醒心跳循环（配 3 秒有界唤醒锁与 WifiLock 自动续持）驱动熄屏网络对账与超期重试；通知栏实时展示在线/重连状态并支持免开应用一键重连；空闲链路新增 15 秒客户端主动出向探针刷新运营商 NAT 映射；串行化隧道关闭与重拨生命周期消除句柄竞态；首页与连接设置页新增安卓省电限制一键放行引导。\n2. 纯本地「每日足迹」工作统计看板：底部主导航与设置页新增每日足迹视图，支持近 7/14 天交互式趋势柱状图按日回溯，一目了然展示发送指令（含语音与附件细分）、拍板解阻、完成交付、操控与在线守护时长及无感重连次数，并提供按项目空间、按 Agent 协同分布榜与当日脱敏动作时间线；统计数据 100% 仅保存在手机本地，支持一键清空。\n\nv1.1.3：\n1. RFC 8305 Happy Eyeballs v2 竞速漫游拨号：传输层落地局域网（250ms 领先）与自建中继并发竞速及多网卡全握手阶梯探测（150ms），异网或蜂窝移动网络下跳过私网黑洞的建连耗时从 10 秒缩短至约 260 毫秒（提速逾 30 倍）。\n2. 全链路切网瞬时自愈与防僵尸连接：Android 原生层精准识别 Wi-Fi/蜂窝网络句柄及 IP 变更并 0ms 瞬时切换新隧道；全面启用 Go 1.23 内核级 TCP 死连接探测（15s 保活适配运营商 CGNAT）、10s 建连握手看门狗、宿主机休眠唤醒即时重注册与 HTTP 旧隧道透明重拨。\n3. 跨重连消息幂等投递保护：客户端与守护进程协同支持 `terminal.send` 幂等键去重（10 分钟窗口），彻底杜绝弱网半开断连后重试导致的终端指令重复执行。\n\nv1.1.2：\n1. 全栈六边形模块化架构升级：按垂直业务领域全面重构 macOS 守护进程（9 大独立服务模块 + 统一子进程安全门禁）、移动端响应式状态层（16 个零循环依赖领域模块）与六大核心交互面板，提升复杂多会话与断网重连场景下的状态稳定性与响应一致性。\n2. Android 原生宿主插件化与分片自更新引擎拆分：引入有序生命周期注册与逆序回收机制，独立隔离网络感知、终端键盘、多语言、通知权限、文件传输及多线程 HTTP Range 分片校验安装引擎，100% 保留既有设备配对密钥与桌面快捷入口。\n\nv1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
+    "notes": "v1.1.4：\n1. 安卓端后台长连接深度加固：前台保活服务内置 15 秒原生唤醒心跳循环（配 3 秒有界唤醒锁与 WifiLock 自动续持）驱动熄屏网络对账与超期重试；通知栏实时展示在线/重连状态并支持免开应用一键重连；空闲链路新增 15 秒客户端主动出向探针刷新运营商 NAT 映射；串行化隧道关闭与重拨生命周期消除句柄竞态；首页与连接设置页新增安卓省电限制一键放行引导。\n2. 纯本地「每日足迹」工作统计看板：底部主导航与设置页新增每日足迹视图，支持近 7/14 天交互式趋势柱状图按日回溯，一目了然展示发送指令（含语音与附件细分）、拍板解阻、完成交付、操控与在线守护时长及无感重连次数，并提供按项目空间、按 Agent 协同分布榜与当日脱敏动作时间线；统计数据 100% 仅保存在手机本地，支持一键清空。\n\nv1.1.3：\n1. RFC 8305 Happy Eyeballs v2 竞速漫游拨号：传输层落地局域网（250ms 领先）与自建中继并发竞速及多网卡全握手阶梯探测（150ms），异网或蜂窝移动网络下跳过私网黑洞的建连耗时从 10 秒缩短至约 260 毫秒（提速逾 30 倍）。\n2. 全链路切网瞬时自愈与防僵尸连接：Android 原生层精准识别 Wi-Fi/蜂窝网络句柄及 IP 变更并 0ms 瞬时切换新隧道；全面启用 Go 1.23 内核级 TCP 死连接探测（15s 保活适配运营商 CGNAT）、10s 建连握手看门狗、宿主机休眠唤醒即时重注册与 HTTP 旧隧道透明重拨。\n3. 跨重连消息幂等投递保护：客户端与守护进程协同支持 `terminal.send` 幂等键去重（10 分钟窗口），彻底杜绝弱网半开断连后重试导致的终端指令重复执行。\n\nv1.1.2：\n1. 全栈六边形模块化架构升级：按垂直业务领域全面重构 macOS 守护进程（9 大独立服务模块 + 统一子进程安全门禁）、移动端响应式状态层（16 个零循环依赖领域模块）与六大核心交互面板，提升复杂多会话与断网重连场景下的状态稳定性与响应一致性。\n2. Android 原生宿主插件化与分片自更新引擎拆分：引入有序生命周期注册与逆序回收机制，独立隔离网络感知、终端键盘、多语言、通知权限、文件传输及多线程 HTTP Range 分片校验安装引擎，100% 保留既有设备配对密钥与桌面快捷入口。\n\nv1.1.1：\n1. 极简端到端加密传输栈瘦身：彻底剥离重型虚拟网卡与第三方网状网络协议栈（移除 50+ 间接依赖与外部 78 MB 预编译包），仅保留轻量级局域网直连（LAN）+ 自建中继（Relay）Noise 端到端加密通道，大幅缩减 Android 原生库、APK 安装包与 macOS 守护进程体积。\n2. 免重配对平滑升级与路线简化：100% 兼容既有设备密钥与配对状态，现有手机覆盖安装即连无需重扫二维码；连接偏好简化为「自动 / 只用局域网 / 只用自建中继」。\n\nv1.1.0：\n1. 本地端口穿透预览与一键推手机：支持点击终端 localhost:PORT 或在控制台端口页直接通过加密通道内嵌预览宿主机 Web/HMR 服务与多资源静态 HTML 目录；新增 `herdr-mobile open`（及 `$BROWSER` 别名 `herdr-mobile-open`）将网址、端口或本地文件实时推送至手机打开。\n2. Git Worktree 并行空间管理：Git 面板与空间长按支持一键新建分支 Worktree 并自动派发新 Agent 空间，或安全移除闲置 Worktree。\n3. 角色模板与原生流式语音口述：新建空间/标签页与切换器直读宿主机 `hc templates` 角色模板启动；输入框支持 Android 原生流式语音口述实时转写。\n4. 崩溃自愈开关与实时推送命令：支持单会话切换 `hc keep` 进程原位自愈、非零退出码徽标展示，以及 `herdr-mobile notify` 自定义实时通知推送。\n5. 终端协议增强与可选安全门禁：支持实时 `OSC 52` 剪贴板直通、全类型 `OSC 8` 文件及行号超链接（`#L10-L20`）与 `OSC 7501` 状态上报；设置页新增控制台与 Git 高危操作可选生物识别/锁屏门禁（默认关闭，5 分钟前台免重复）。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.3/b21/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.4/b22/part-00.bin",
         "bytes": 8388608,
-        "sha256": "5abe178c2b3c7c4d92dde3e5008ac9a2cb132a62f02cdb967fa4616c1402e25b"
+        "sha256": "2bf896f1a32866346908d0cd481d41dbc6b33a02a214611ce90b42638fdb0c7a"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.3/b21/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.4/b22/part-01.bin",
         "bytes": 8388608,
-        "sha256": "35bc516a58b559d2e29a3a37ae23f163e00415d2927901b7ec1b2bea41931246"
+        "sha256": "219afb219c5266768b0f4bb78e2fdce664f53c552491c346005637cf17458cbd"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.3/b21/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.4/b22/part-02.bin",
         "bytes": 8388608,
-        "sha256": "527263920f1a25c4686be03e1ee8330cac268fbe0abdb7a6ad48739f37c71f6d"
+        "sha256": "3a28dcc69532626539de72a6fd083aa2c1a0d565a7f2311f27197544bafe9ec9"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.3/b21/part-03.bin",
-        "bytes": 3799808,
-        "sha256": "552ec41d564ff9ee1987df50e64d4fa8edf7cb295862f081bda93b6dff6a482a"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.1.4/b22/part-03.bin",
+        "bytes": 3818056,
+        "sha256": "3f631acddc0435c54975d616d76c658cad7b836957f00d851a4e55d754cae4d9"
       }
     ]
   },
   "companion": {
-    "version": "1.1.3",
+    "version": "1.1.4",
     "latest_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json",
     "latest_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json.sig",
-    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.3/latest.json",
-    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.3/latest.json.sig",
+    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.4/latest.json",
+    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.4/latest.json.sig",
     "latest_apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/Herdr-Mobile.apk.bin",
     "assets": [
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.3/herdr-mobile-macos-arm64",
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.3/herdr-mobile-macos-amd64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.4/herdr-mobile-macos-arm64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.4/herdr-mobile-macos-amd64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-arm64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-amd64"
     ]
   },
   "platforms": {
     "android": {
-      "filename": "Herdr-Mobile-1.1.3-b21.apk",
-      "version": "1.1.3",
-      "version_code": 21,
-      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.3/Herdr-Mobile.apk.bin",
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.3/Herdr-Mobile.apk.bin",
-      "bytes": 28965632,
-      "sha256": "1b3773db5337e2320d278418d75282c0909fddfa38e47aa2de63c0fc2dac2239"
+      "filename": "Herdr-Mobile-1.1.4-b22.apk",
+      "version": "1.1.4",
+      "version_code": 22,
+      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.4/Herdr-Mobile.apk.bin",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.1.4/Herdr-Mobile.apk.bin",
+      "bytes": 28983880,
+      "sha256": "9f90d17eba447e75679531072e32c97cc571eadb1806f6cde5f8bf3688841bec"
     },
     "ios": {
-      "version": "1.1.3",
-      "build": 21,
+      "version": "1.1.4",
+      "build": 22,
       "label": "查看 iOS 安装方式",
       "url": "",
       "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
