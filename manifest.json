@@ -1,72 +1,72 @@
 {
   "name": "Herdr Mobile",
-  "version": "1.0.14",
-  "version_code": 15,
-  "release_title": "Herdr Mobile v1.0.14",
-  "release_notes": "v1.0.14：\n1. 修复误报「Can't reach the computer」弹窗：优化 Mac 管理磁盘空间扫描（常规文件直读 + 4 并发 -x 限域 5 秒上限 + 60 秒目录缓存），冷扫描由 15 秒超时降至 5 秒内、二次打开毫秒级返回。\n2. 精准区分请求超时与断线：请求超时不再误报无法连接电脑，并为 Mac 管理页面补齐组件卸载保护，切回 Agent 或终端后不再弹出残留后台错误提示。",
-  "commit": "ea5e057",
-  "updated_at": "2026-12-19 08:26:30 +0800",
+  "version": "1.0.15",
+  "version_code": 16,
+  "release_title": "Herdr Mobile v1.0.15",
+  "release_notes": "v1.0.15：\n1. 新增 Agent 配置中心（GUI）：在 AGENTS.md 旁及菜单接入全部已支持 Agent 的结构化配置编辑（agy/Codex/Claude/OpenCode/OMP/Pi/Gemini 等），局部保真写入且屏蔽敏感密钥，并支持在线同步官方文档对比新增、变更与废弃项。\n2. TUI 向上滑动与历史翻页流畅度优化：GPU 合成滚动同步、rAF 触控合帧、亚行平滑偏移、近顶预取与零黑屏重排。\n3. 底部导航升级为居中悬浮胶囊按钮并内联状态提示，减少垂直空间占用。\n4. 修复「Can't reach the computer」超时误报，Mac 磁盘扫描 4 并发 -x 限域提速并支持 60 秒目录缓存。",
+  "commit": "c3424df",
+  "updated_at": "2026-12-19 09:23:28 +0800",
   "apk": {
-    "filename": "Herdr-Mobile-1.0.14-b15.apk",
+    "filename": "Herdr-Mobile-1.0.15-b16.apk",
     "asset_name": "Herdr-Mobile.apk",
-    "bytes": 32756346,
-    "mib": 31.24,
-    "sha256": "6358d10f3de7b20b8283d32ecc9a2df353ee517c5c75b9117031ac6777135b66",
-    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.14/Herdr-Mobile.apk.bin",
+    "bytes": 32774406,
+    "mib": 31.26,
+    "sha256": "223d90976151fc7166074c69476c0393d869de3a71ca9804a0408349f12d3cc0",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.15/Herdr-Mobile.apk.bin",
     "github_url": "",
-    "release_title": "Herdr Mobile v1.0.14",
-    "release_notes": "v1.0.14：\n1. 修复误报「Can't reach the computer」弹窗：优化 Mac 管理磁盘空间扫描（常规文件直读 + 4 并发 -x 限域 5 秒上限 + 60 秒目录缓存），冷扫描由 15 秒超时降至 5 秒内、二次打开毫秒级返回。\n2. 精准区分请求超时与断线：请求超时不再误报无法连接电脑，并为 Mac 管理页面补齐组件卸载保护，切回 Agent 或终端后不再弹出残留后台错误提示。",
-    "notes": "v1.0.14：\n1. 修复误报「Can't reach the computer」弹窗：优化 Mac 管理磁盘空间扫描（常规文件直读 + 4 并发 -x 限域 5 秒上限 + 60 秒目录缓存），冷扫描由 15 秒超时降至 5 秒内、二次打开毫秒级返回。\n2. 精准区分请求超时与断线：请求超时不再误报无法连接电脑，并为 Mac 管理页面补齐组件卸载保护，切回 Agent 或终端后不再弹出残留后台错误提示。",
+    "release_title": "Herdr Mobile v1.0.15",
+    "release_notes": "v1.0.15：\n1. 新增 Agent 配置中心（GUI）：在 AGENTS.md 旁及菜单接入全部已支持 Agent 的结构化配置编辑（agy/Codex/Claude/OpenCode/OMP/Pi/Gemini 等），局部保真写入且屏蔽敏感密钥，并支持在线同步官方文档对比新增、变更与废弃项。\n2. TUI 向上滑动与历史翻页流畅度优化：GPU 合成滚动同步、rAF 触控合帧、亚行平滑偏移、近顶预取与零黑屏重排。\n3. 底部导航升级为居中悬浮胶囊按钮并内联状态提示，减少垂直空间占用。\n4. 修复「Can't reach the computer」超时误报，Mac 磁盘扫描 4 并发 -x 限域提速并支持 60 秒目录缓存。",
+    "notes": "v1.0.15：\n1. 新增 Agent 配置中心（GUI）：在 AGENTS.md 旁及菜单接入全部已支持 Agent 的结构化配置编辑（agy/Codex/Claude/OpenCode/OMP/Pi/Gemini 等），局部保真写入且屏蔽敏感密钥，并支持在线同步官方文档对比新增、变更与废弃项。\n2. TUI 向上滑动与历史翻页流畅度优化：GPU 合成滚动同步、rAF 触控合帧、亚行平滑偏移、近顶预取与零黑屏重排。\n3. 底部导航升级为居中悬浮胶囊按钮并内联状态提示，减少垂直空间占用。\n4. 修复「Can't reach the computer」超时误报，Mac 磁盘扫描 4 并发 -x 限域提速并支持 60 秒目录缓存。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.14/b15/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.15/b16/part-00.bin",
         "bytes": 8388608,
         "sha256": "67d0210017ab817db5769f284e348cc84adc361cd42a524ffe07470f1be231d9"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.14/b15/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.15/b16/part-01.bin",
         "bytes": 8388608,
         "sha256": "7411284b919682ab6853e4da92400af8926f38408759cbf6a1d19adaa67b1c35"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.14/b15/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.15/b16/part-02.bin",
         "bytes": 8388608,
-        "sha256": "26ae229348d8f9f789abd2d42bbd24f4fa48b97740de172728ef9931654b7307"
+        "sha256": "db4a99290482341803cce676f8d82abd8d8198cdf0adc3749ac7de072132fd12"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.14/b15/part-03.bin",
-        "bytes": 7590522,
-        "sha256": "4b5793b8fe70b608de2378fa27bfefffaccaf2c628679804094b3e978ac3e923"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/v1.0.15/b16/part-03.bin",
+        "bytes": 7608582,
+        "sha256": "4925d30f302b65a9a3f17d395d81a1508248080da5a1f0c7f57c37361c823a31"
       }
     ]
   },
   "companion": {
-    "version": "1.0.14",
+    "version": "1.0.15",
     "latest_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json",
     "latest_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/latest.json.sig",
-    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.14/latest.json",
-    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.14/latest.json.sig",
+    "versioned_manifest": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.15/latest.json",
+    "versioned_sig": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.15/latest.json.sig",
     "latest_apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/Herdr-Mobile.apk.bin",
     "assets": [
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.14/herdr-mobile-macos-arm64",
-      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.14/herdr-mobile-macos-amd64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.15/herdr-mobile-macos-arm64",
+      "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.15/herdr-mobile-macos-amd64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-arm64",
       "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/latest/download/herdr-mobile-macos-amd64"
     ]
   },
   "platforms": {
     "android": {
-      "filename": "Herdr-Mobile-1.0.14-b15.apk",
-      "version": "1.0.14",
-      "version_code": 15,
-      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.14/Herdr-Mobile.apk.bin",
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.14/Herdr-Mobile.apk.bin",
-      "bytes": 32756346,
-      "sha256": "6358d10f3de7b20b8283d32ecc9a2df353ee517c5c75b9117031ac6777135b66"
+      "filename": "Herdr-Mobile-1.0.15-b16.apk",
+      "version": "1.0.15",
+      "version_code": 16,
+      "url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.15/Herdr-Mobile.apk.bin",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.0.15/Herdr-Mobile.apk.bin",
+      "bytes": 32774406,
+      "sha256": "223d90976151fc7166074c69476c0393d869de3a71ca9804a0408349f12d3cc0"
     },
     "ios": {
-      "version": "1.0.14",
-      "build": 15,
+      "version": "1.0.15",
+      "build": 16,
       "label": "查看 iOS 安装方式",
       "url": "",
       "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
