@@ -167,3 +167,40 @@ html[lang=zh] .label{font-size:14px}
   .tools{gap:2px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Feature guide */
+#features{grid-template-columns:36% minmax(0,1fr);gap:8%}
+.finder{position:sticky;top:40px}
+.finder h2{font-size:clamp(34px,3.75vw,49px)}
+.find-field{margin:26px 0 16px;display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;background:var(--soft);padding:0 14px;color:var(--muted)}
+.find-field:focus-within{outline:2px solid var(--accent)}
+.find-field input{appearance:none;background:none;color:var(--text);border:none;padding:0;min-height:50px;font:inherit;outline:none;width:100%;min-width:0}
+.find-field input::placeholder{color:var(--muted);opacity:1}
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.topics button{font-weight:530;font-size:14px;min-width:48px;border-radius:10px;border:1px solid var(--line);padding:0 14px}
+.topics button:hover{border-color:var(--accent)}
+.topics [aria-pressed=true]{background:var(--text);border-color:var(--text);color:var(--paper)}
+#feature-count{color:var(--muted);font-size:14px;margin-top:16px}
+.catalog{border-bottom:1px solid var(--line)}
+.catalog summary{gap:18px;justify-content:flex-start;padding:19px 0;font-size:20px;font-weight:580;letter-spacing:-.025em}
+.catalog summary svg{color:var(--accent);width:23px;height:23px;stroke-width:1.65}
+.catalog summary:after{margin-left:auto;color:var(--muted)}
+.catalog small{display:block;margin-top:5px;letter-spacing:0;line-height:1.45;font-size:14px}
+.catalog [open] summary,.catalog [open] summary:after{color:var(--accent)}
+.catalog dl{margin:0 30px 28px 41px}
+.catalog dl div:not([hidden])~div{margin-top:19px}
+.catalog dt{font-weight:620;line-height:1.4}
+.catalog dd{margin:4px 0 0;color:var(--muted);line-height:1.6;overflow-wrap:anywhere}
+#no-results{padding:22px 0}
+@media(max-width:767px){
+  #features{grid-template-columns:minmax(0,1fr);gap:20px}
+  .finder{position:static}
+  .finder h2{font-size:32px}
+  .find-field{margin:18px 0 12px}
+  .topics button{padding-inline:4px}
+  .catalog summary{gap:12px;font-size:17px;line-height:1.45;padding:16px 0}
+  .catalog summary svg{width:20px;height:20px}
+  .catalog small{font-size:13px}
+  .catalog dl{margin:2px 0 22px}
+}
+@media(max-height:610px){.finder{position:static}}

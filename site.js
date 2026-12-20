@@ -188,3 +188,67 @@ download.onclick = async () => {
   }
 }
 loadRelease()
+
+// Keep the guide usable as native disclosure panels without JavaScript.
+const search = $('#find-feature')
+const topics = [...document.querySelectorAll('[data-topic]')]
+const groups = [...document.querySelectorAll('[data-group]')].map(panel => ({
+  panel,
+  title: panel.querySelector('summary').textContent.toLowerCase(),
+  entries: [...panel.querySelectorAll('dl > div')].map(row => ({row, text: row.textContent.toLowerCase()}))
+}))
+let topic = 'all'
+function filterFeatures() {
+  const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean)
+  let total = 0, categories = 0
+  for (const {panel, title, entries} of groups) {
+    const included = topic === 'all' || panel.dataset.group === topic
+    // A heading like “screenshots, voice & alerts” should not turn a search
+    // for screenshots into three unrelated results.
+    const direct = entries.some(({text}) => words.every(word => text.includes(word)))
+    let matches = 0
+    for (const {row, text} of entries) {
+      row.hidden = !included || !words.every(word => text.includes(word) || (!direct && title.includes(word)))
+      if (!row.hidden) matches++
+    }
+    panel.hidden = !matches
+    if (matches) categories++
+    total += matches
+  }
+  for (const {panel} of groups) {
+    panel.open = !panel.hidden && (words.length > 0 || categories === 1)
+  }
+  for (const button of topics) button.setAttribute('aria-pressed', String(button.dataset.topic === topic))
+  $('#no-results').hidden = total !== 0
+  $('#feature-count').textContent = localize(
+    categories + (categories === 1 ? ' topic' : ' topics') + ' · ' + total + (total === 1 ? ' task' : ' tasks'),
+    categories + ' 组功能 · ' + total + ' 项操作'
+  )
+}
+function selectTopic(id) {
+  topic = id
+  search.value = ''
+  filterFeatures()
+}
+for (const button of topics) button.onclick = () => selectTopic(button.dataset.topic)
+search.oninput = () => {
+  topic = 'all'
+  filterFeatures()
+}
+function showLinkedFeature() {
+  const group = groups.find(({panel}) => '#' + panel.id === location.hash)
+  if (!group) return
+  selectTopic('all')
+  group.panel.open = true
+  group.panel.scrollIntoView()
+}
+window.addEventListener('hashchange', showLinkedFeature)
+document.addEventListener('locale', () => {
+  search.placeholder = localize('Search Git, screenshots, tokens…', '搜索 Git、截图、额度…')
+  search.setAttribute('aria-label', localize('Search all features', '搜索全部功能'))
+  const opened = groups.filter(({panel}) => panel.open)
+  filterFeatures()
+  for (const {panel} of opened) panel.open = true
+})
+$('#feature-tools').hidden = false
+showLinkedFeature()

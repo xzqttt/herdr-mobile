@@ -27,7 +27,7 @@
   <div class="wrap bar">
     <a href="#top" class="brand"><img src="assets/icon.svg" alt="">Herdr Mobile</a>
     <nav id="links">
-      <a href="#features"><span lang="en">Features</span><span lang="zh">功能</span></a>
+      <a href="#features"><span lang="en">Features</span><span lang="zh">功能指南</span></a>
       <a href="#demo"><span lang="en">Demo</span><span lang="zh">演示</span></a>
       <a href="#setup"><span lang="en">Setup</span><span lang="zh">安装指南</span></a>
       <a href="#faq"><span lang="en">FAQ</span><span lang="zh">常见问题</span></a>
@@ -45,7 +45,7 @@
       <div class="intro">
         <div class="badge"><i></i><span id="version">Herdr Mobile</span><b></b>Android + macOS</div>
         <h1><span lang="en">Your coding agents,<br><em>in your pocket.</em></span><span lang="zh">把编程智能体<br><em>装进口袋。</em></span></h1>
-        <p><span lang="en">Let your agents run on your Mac. Review changes, approve requests, and take over the terminal from your Android phone.</span><span lang="zh">让智能体在 Mac 上继续工作。用 Android 手机查看代码改动、回应权限请求，随时接手终端。</span></p>
+        <p><span lang="en">Run coding agents on your Mac. From Android, approve edits, review Git diffs, preview local apps and check token usage.</span><span lang="zh">让智能体在 Mac 上工作。用 Android 手机审批修改、查看 Git 差异、预览本地应用，还能追踪 Token 消耗。</span></p>
         <div class="actions">
           <a href="#setup" class="button primary"><svg aria-hidden="true"><use href="#arrow"/></svg><span lang="en">Get Herdr Mobile</span><span lang="zh">获取 Herdr Mobile</span></a>
           <a href="#demo" class="button outline" id="watch"><svg aria-hidden="true"><use href="#play"/></svg><span lang="en">Watch demo</span><span lang="zh">观看演示</span><small>0:24</small></a>
@@ -70,18 +70,336 @@
     </div>
   </div>
   <section class="wrap block two" id="features">
-    <div>
-      <div class="label"><span lang="en">Features</span><span lang="zh">产品功能</span></div>
-      <h2><span lang="en">Step away from<br> your desk.</span><span lang="zh">离开工位，<br>也能跟进开发。</span></h2>
-      <p><span lang="en">Your project, tools and running sessions stay on your Mac. Herdr Mobile connects to them through a small macOS companion.</span><span lang="zh">项目、开发工具和会话都留在 Mac 上。手机通过 macOS 上的 Companion 连接它们。</span></p>
+    <div class="finder">
+      <div class="label"><span lang="en">Feature guide</span><span lang="zh">功能指南</span></div>
+      <h2><span lang="en">What can you do<br> from your phone?</span><span lang="zh">手机上能做什么？</span></h2>
+      <p><span lang="en">Your tools run on your Mac. Find a task below to see where to start in the Android app.</span><span lang="zh">开发工具在 Mac 上运行。按任务搜索，或按 Android 应用里的入口浏览。</span></p>
+      <div id="feature-tools" hidden>
+        <label class="find-field">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input id="find-feature" type="search" autocomplete="off">
+        </label>
+        <div class="topics">
+          <button data-topic="all" aria-pressed="true"><span lang="en">All</span><span lang="zh">全部</span></button>
+          <button data-topic="agents" aria-pressed="false"><span lang="en">Agents</span><span lang="zh">Agent 管理</span></button>
+          <button data-topic="mac" aria-pressed="false"><span lang="en">Mac</span><span lang="zh">Mac 管理</span></button>
+          <button data-topic="stats" aria-pressed="false"><span lang="en">Stats</span><span lang="zh">使用统计</span></button>
+          <button data-topic="discover" aria-pressed="false"><span lang="en">Discover</span><span lang="zh">专家发现</span></button>
+          <button data-topic="settings" aria-pressed="false"><span lang="en">Settings</span><span lang="zh">设置</span></button>
+        </div>
+        <div id="feature-count" role="status"></div>
+      </div>
     </div>
-    <div class="rows">
-      <article><h3><span lang="en">Find what needs you</span><span lang="zh">优先处理等待中的任务</span></h3>
-        <p><span lang="en">Filter agents by status across workspaces. When a task pauses, check the project, branch and requested action before answering.</span><span lang="zh">按状态筛选不同工作区的智能体。任务暂停时，先确认项目、分支和请求的操作，再决定如何回复。</span></p></article>
-      <article><h3><span lang="en">Answer in context</span><span lang="zh">带着上下文回复</span></h3>
-        <p><span lang="en">Allow a single edit, decline it, or open the live terminal to read earlier output and send a follow-up instruction.</span><span lang="zh">可以只允许本次修改，也可以拒绝。需要更多信息时，打开实时终端翻看历史输出，继续补充指令。</span></p></article>
-      <article><h3><span lang="en">Inspect the result</span><span lang="zh">核对实际交付</span></h3>
-        <p><span lang="en">Read the Git diff, browse workspace files and open generated HTML reports. Preview a local development server on your phone through the paired Mac.</span><span lang="zh">查看 Git 差异、浏览工作区文件、打开生成的 HTML 报告。还可以通过已配对的 Mac 在手机上预览本地开发服务。</span></p></article>
+    <div class="catalog">
+      <details id="feature-sessions" data-group="agents">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v12H9l-5 4v-4H3z M7 8h10M7 12h6"/></svg>
+          <span><span lang="en">Agent sessions &amp; approvals</span><span lang="zh">会话管理与审批</span><small><span lang="en">Agents → + / Needs you</span><span lang="zh">Agent 管理 → 新建 / 待确认</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Start a task</span><span lang="zh">启动任务</span></dt>
+            <dd><span lang="en">Pick a folder, then launch an installed coding agent, a shell or an hc template. Reuse a recent prompt or choose an expert for the task.</span><span lang="zh">选择项目目录，启动已安装的智能体、Shell 或 hc 角色模板。可以复用最近任务，或指定一位专家来执行。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Find the blocker</span><span lang="zh">找到卡点</span></dt>
+            <dd><span lang="en">Search by agent, project or branch. Filter waiting, working, done and idle tasks across available machines. Pin frequent sessions and close idle ones in a batch without closing pinned agents.</span><span lang="zh">按智能体、项目或分支搜索，按节点筛选待确认、运行中、完成和空闲任务。常用会话可以置顶，批量清理空闲任务时会保留置顶项。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Review a request</span><span lang="zh">审批权限</span></dt>
+            <dd><span lang="en">Check the branch and requested action. Approve once, decline, or open the terminal for context. Batch approval only selects eligible one-time choices. Review the list before confirming.</span><span lang="zh">核对分支和请求内容，允许一次、拒绝或打开终端查看上下文。批量审批只选择符合条件的单次授权，确认前可核对列表。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Move to the next task</span><span lang="zh">切换与追问</span></dt>
+            <dd><span lang="en">Jump to the next waiting agent. Send a preset prompt to summarize progress, run tests or review the diff. Use Ctrl+C to interrupt a running command.</span><span lang="zh">跳到下一个等待中的智能体。用快捷指令要求总结进度、跑测试或自查差异，需要时发送 Ctrl+C 中断命令。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-voice" data-group="agents">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 10v1a7 7 0 0 0 14 0v-1M12 18v4M9 22h6"/></svg>
+          <span><span lang="en">Screenshot feedback, voice &amp; alerts</span><span lang="zh">截图批注、语音与通知</span><small><span lang="en">Agents → Microphone / Space → +</span><span lang="zh">Agent 管理 → 麦克风 / 空间 → 附件</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Annotate a screenshot</span><span lang="zh">截图批注与派单</span></dt>
+            <dd><span lang="en">Capture the Mac desktop or a window with screen recording permission. Draw boxes, circles, arrows and numbered pins. Send the annotated image with instructions such as “Move ① below ②.”</span><span lang="zh">授权 Mac 屏幕录制后，抓取桌面或指定窗口。框选、画圈、加箭头和编号，再把批注图和「把①移到②下面」一起发给智能体。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Use push-to-talk and voice commands</span><span lang="zh">口袋对讲机</span></dt>
+            <dd><span lang="en">Choose an agent, dictate a task or answer a supported prompt by voice or button. Read the current status aloud or enable spoken summaries for blocked and completed tasks. Speech support depends on Android services and language.</span><span lang="zh">选中智能体，按键对讲派单，或用语音口令和大按钮回复选项。可以听当前状态，也可自动播报等待确认和完工摘要。语音能力取决于 Android 服务和语言。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Respond outside the app</span><span lang="zh">通知栏与锁屏操作</span></dt>
+            <dd><span lang="en">Enable alerts for questions and completion separately. Supported approval prompts offer approve and reject actions in notifications. Lock-screen visibility depends on Android permissions.</span><span lang="zh">分别设置待确认和完工提醒。部分通知可直接批准或驳回，锁屏可见性取决于 Android 权限和系统设置。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Check the Android widget</span><span lang="zh">桌面小组件</span></dt>
+            <dd><span lang="en">Add the Android widget for counts of working, waiting and finished agents alongside Mac CPU and memory usage. Use the screen-off test in Settings to troubleshoot missed alerts.</span><span lang="zh">添加 Android 桌面小组件，查看运行、待确认、已完成数量以及 Mac CPU 和内存。在设置里做息屏自测，排查漏提醒。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-git" data-group="agents">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 8a3 3 0 1 0 0-6 3 3 0 1 0 0 6M7 8v8m0 6a3 3 0 1 0 0-6 3 3 0 1 0 0 6M17 10a3 3 0 1 0 0-6 3 3 0 1 0 0 6M17 10q0 7-7 8"/></svg>
+          <span><span lang="en">Git, worktrees &amp; session history</span><span lang="zh">Git、Worktree 与历史续接</span><small><span lang="en">Agents → History / Space → Git</span><span lang="zh">Agent 管理 → 历史会话 / 空间 → Git 速览</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Resume a conversation</span><span lang="zh">接续历史对话</span></dt>
+            <dd><span lang="en">Filter local history by agent, keyword, folder, related worktrees or all projects. Reopen a live session directly or use the original CLI to resume a saved one.</span><span lang="zh">按智能体、关键词、当前目录、同仓 Worktree 或全部项目筛选历史。运行中的会话可直接跳转，已结束的会话由原命令行工具恢复。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Try another approach</span><span lang="zh">并行试验两种方案</span></dt>
+            <dd><span lang="en">Start a branch in a new Git worktree. Where the CLI supports forking, carry an earlier conversation into a separate worktree. Switch between sibling branches and the main project from the workspace header.</span><span lang="zh">创建分支 Worktree，让两套方案各用独立目录。支持会话分叉的工具可把历史上下文带入另一个 Worktree。从空间顶部切回主项目或兄弟分支。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Review the patch</span><span lang="zh">审查代码改动</span></dt>
+            <dd><span lang="en">Check the upstream branch and ahead/behind counts. Inspect changed files, line diffs and commit history. Copy a hash or send the relevant path back to the agent.</span><span lang="zh">核对上游分支和领先、落后数量，逐文件看差异与提交历史。复制提交哈希，或把相关路径交回智能体。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Publish changes deliberately</span><span lang="zh">提交与清理</span></dt>
+            <dd><span lang="en">Pull with fast-forward only, push existing commits, or stage all changes and commit and push together. Check the full change list first. Worktree removal stops on uncommitted changes.</span><span lang="zh">支持仅快进拉取、推送已有提交，或暂存全部改动后提交并推送。执行前先检查完整变更列表。移除 Worktree 时遇到未提交改动会中止。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-preview" data-group="mac">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h8l2 2h10v13H2zM2 10h20"/></svg>
+          <span><span lang="en">Files, HTML reports &amp; localhost</span><span lang="zh">文件、HTML 报告与本地预览</span><small><span lang="en">Mac → Files / Procs → Ports</span><span lang="zh">Mac 管理 → 文件 / 进程 → 端口</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Edit from the phone</span><span lang="zh">管理文件</span></dt>
+            <dd><span lang="en">Browse folders and hidden files, create directories, edit text, rename items, delete files or open them on the Mac. macOS privacy permissions still apply.</span><span lang="zh">浏览目录和隐藏文件，新建文件夹、编辑文本、重命名、删除，或让 Mac 打开文件。系统受保护目录仍需 macOS 授权。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Inspect an attachment</span><span lang="zh">查看与分享产物</span></dt>
+            <dd><span lang="en">Open supported file links in terminal output. Zoom into images, copy a path, download files to Android or share them with another app.</span><span lang="zh">点击终端输出中支持的文件链接，放大查看图片、复制路径、下载到 Android，或交给其他应用分享。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Find the latest report</span><span lang="zh">查找 HTML 报告</span></dt>
+            <dd><span lang="en">Search HTML pages from the workspace and ~/herdr-files by title or source. Switch between rendered preview and source, or insert the path into a follow-up prompt.</span><span lang="zh">在工作区与 ~/herdr-files 聚合的 HTML 列表中按标题或来源筛选。切换预览和源码，或把报告路径填入下一条指令。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Test a running site</span><span lang="zh">预览本地服务</span></dt>
+            <dd><span lang="en">Open a localhost port from a terminal link or the port list. The paired Mac proxies HTTP and WebSocket traffic so a development server can stay local.</span><span lang="zh">点击终端里的 localhost 链接，或从端口列表打开服务。通过已配对 Mac 转发 HTTP 和 WebSocket，开发服务可留在本机。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Send a result from a script</span><span lang="zh">让脚本主动推送结果</span></dt>
+            <dd><span lang="en">Use herdr-mobile open on the Mac to send a URL, port or file to an online phone. Use herdr-mobile notify for a build or test notification.</span><span lang="zh">在 Mac 上用 herdr-mobile open 向在线手机发送网址、端口或文件。构建或测试结束时，用 herdr-mobile notify 推送通知。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-mac" data-group="mac">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20v13H2zM8 21h8M12 17v4"/></svg>
+          <span><span lang="en">Mac controls, processes &amp; servers</span><span lang="zh">Mac 控制、进程与服务器</span><small><span lang="en">Mac → Sys / Run / Procs / Servers</span><span lang="zh">Mac 管理 → 系统 / 命令 / 进程 / 服务器</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Keep a build running</span><span lang="zh">远程管理 Mac</span></dt>
+            <dd><span lang="en">Prevent sleep for a long build, inspect a screenshot, exchange clipboard text, adjust volume or launch an app. Lock or sleep the Mac when finished. Sleep can interrupt the connection.</span><span lang="zh">长任务期间阻止休眠，按需截图、双向传递剪贴板文本、调节音量或启动应用。结束后可锁屏或让 Mac 睡眠，睡眠可能中断连接。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Run repeatable checks</span><span lang="zh">运行 Shell 和宏</span></dt>
+            <dd><span lang="en">Run a shell command in a chosen directory. Inspect output, exit status and elapsed time. Save frequent commands with their working directories as reusable macros.</span><span lang="zh">指定目录执行 Shell 命令，核对输出、退出码和耗时。常用命令可连同工作目录保存为宏。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Find a resource spike</span><span lang="zh">定位资源占用</span></dt>
+            <dd><span lang="en">Check CPU, memory and disk, drill into directory sizes, sort processes and inspect listening ports. Stop a process or restart a service after identifying the owner.</span><span lang="zh">查看 CPU、内存和磁盘，逐层查看目录大小，按占用排序进程、检查监听端口。确认归属后可停止进程或重启服务。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Check connected servers</span><span lang="zh">检查服务器状态</span></dt>
+            <dd><span lang="en">Refresh local and configured remote server checks. Available actions depend on the target and permissions, including service restarts and reboot on supported hosts.</span><span lang="zh">刷新本机和已配置远端服务器的状态。可按目标支持的操作及权限重启服务，部分主机还支持重启系统。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-stats" data-group="stats">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3v18h17M9 16v-5M14 16V5M19 16V8"/></svg>
+          <span><span lang="en">Token usage, time &amp; activity</span><span lang="zh">Token 消耗、工时与使用记录</span><small><span lang="en">Stats → Period → Project / Model / Agent</span><span lang="zh">使用统计 → 周期 → 项目 / 模型 / Agent</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Trace token usage</span><span lang="zh">追踪 Token 去向</span></dt>
+            <dd><span lang="en">Compare input, output and cached tokens by project, model or agent. Use day, three-day, week, month or all-time views. Totals reflect available Mac logs and may differ from provider billing.</span><span lang="zh">按项目、模型或智能体查看输入、输出及缓存 Token。支持一天、三天、一周、一个月及全部周期。数据来自 Mac 可读取的日志，可能与供应商账单不同。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Separate parallel work from elapsed time</span><span lang="zh">区分并行工时和实际时长</span></dt>
+            <dd><span lang="en">Compare the combined time of concurrent sessions with elapsed active time after overlaps are removed. Inspect hourly activity and the first and last working times.</span><span lang="zh">对比多个会话累积工时与扣除重叠后的活跃时长，查看每日首末工作时间和 24 小时活跃分布。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Review the day</span><span lang="zh">回顾一天的操作</span></dt>
+            <dd><span lang="en">Drill into a day to see prompts, decisions, completions, Git actions, remote operations and previews. Check phone opens, foreground time and reconnects. Clear local activity records when needed.</span><span lang="zh">从趋势图下钻到单日，回看派单、审批、完成、Git 操作、远程管控和预览记录。查看手机打开次数、前台时长与重连情况，按需清空本地活动记录。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Share a recap</span><span lang="zh">生成开发战报</span></dt>
+            <dd><span lang="en">View milestones and generate a daily summary poster. Review its contents before sharing it from your phone.</span><span lang="zh">查看成就勋章，生成每日研发战报海报。分享前可以先核对画面内容。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-experts" data-group="discover">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20M16 8l-2 6-6 2 2-6z"/></svg>
+          <span><span lang="en">Experts, skills &amp; open-source radar</span><span lang="zh">专家、技能与开源雷达</span><small><span lang="en">Discover → Experts &amp; Skills / OSS Radar</span><span lang="zh">专家发现 → 专家与技能 / 开源雷达</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Choose a specialist</span><span lang="zh">挑选专家派单</span></dt>
+            <dd><span lang="en">Start from six built-in roles covering architecture, full-stack development, UI/UX, performance and security, research, and product writing. Customize the prompt and preferred agent, or create a new role.</span><span lang="zh">从架构、全栈、UI/UX、性能与安全、技术调研、产品策略与文案六类内置专家中选择。调整提示词和首选智能体，也可新建自己的专家。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Attach your own skills</span><span lang="zh">挂载自己的技能</span></dt>
+            <dd><span lang="en">Search the Mac’s skills, create or edit SKILL.md, sync to supported tools and choose which skills to attach to an expert.</span><span lang="zh">搜索 Mac 上的技能，新建或编辑 SKILL.md，同步给支持的工具，再为专家勾选要挂载的技能。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Discover related code</span><span lang="zh">寻找同技术栈项目</span></dt>
+            <dd><span lang="en">Choose a workspace for stack-based recommendations. Filter GitHub Trending by language and period. Check discussions from X and Hacker News when those sources are reachable.</span><span lang="zh">选择工作区，根据项目技术栈找相关开源项目。按语言和周期筛选 GitHub Trending，在数据源可用时查看 X 与 Hacker News 上的热议项目。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Turn a find into a task</span><span lang="zh">把发现变成调研任务</span></dt>
+            <dd><span lang="en">Open a project or send it to a research expert to compare its approach with your code. Unread counts help you return to new recommendations.</span><span lang="zh">打开项目原文，或交给调研专家，对比它的实现和当前代码。通过未读角标找到上次浏览之后的新推荐。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-context" data-group="agents">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16"/></svg>
+          <span><span lang="en">Files, prompts &amp; slash commands</span><span lang="zh">文件引用、提示词与快捷命令</span><small><span lang="en">Agents → Space → Message box</span><span lang="zh">Agent 管理 → 空间 → 输入框</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Bring in context with @</span><span lang="zh">用 @ 引入上下文</span></dt>
+            <dd><span lang="en">Type @ to find project files, folders, Git changes, commits, related worktrees and installed skills. Drill into a directory to narrow the list.</span><span lang="zh">输入 @ 检索文件、目录、Git 变更、最近提交、关联 Worktree 和已安装技能。可进入子目录继续筛选。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Run a slash command</span><span lang="zh">用 / 调用命令</span></dt>
+            <dd><span lang="en">Start a message with / to search the active agent’s built-in commands, custom workflows and skills. Insert one into a draft or send a command that needs no arguments.</span><span lang="zh">行首输入 /，按当前智能体搜索内置命令、自定义工作流和技能。可以填入草稿，无参数命令也能直接发送。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Attach evidence</span><span lang="zh">发送附件与剪贴板内容</span></dt>
+            <dd><span lang="en">Attach a photo or file, paste several clipboard snippets, or dictate a prompt with Android speech input. From other panels, insert a file path, branch, port or process ID directly into the active draft.</span><span lang="zh">添加照片、文件，连续粘贴剪贴板片段，或用 Android 语音输入。还能从其他面板把路径、分支、端口或进程 ID 直接填给当前智能体。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Keep drafts separate</span><span lang="zh">保留各会话草稿</span></dt>
+            <dd><span lang="en">Switch sessions without mixing unfinished prompts. Check pending sends after a disconnect. If delivery is uncertain, inspect the terminal before resending.</span><span lang="zh">切换会话时分别保留未写完的指令。断线后可查看待发送状态，如未确认送达，先核对终端再重发。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-terminal" data-group="agents">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20v16H2zM6 9l3 3-3 3M12 15h5"/></svg>
+          <span><span lang="en">Live terminal &amp; split panes</span><span lang="zh">实时终端与分屏</span><small><span lang="en">Agents → Space → More</span><span lang="zh">Agent 管理 → 空间 → 更多</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Take the keyboard</span><span lang="zh">直接控制终端</span></dt>
+            <dd><span lang="en">Switch from the prompt box to direct terminal input for interactive programs. Use the shortcut bar for modifiers, arrows, Esc and control sequences.</span><span lang="zh">从指令输入框切到终端直输，操作交互式程序。通过快捷栏输入组合键、方向键、Esc 和控制序列。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Read earlier output</span><span lang="zh">检索历史输出</span></dt>
+            <dd><span lang="en">Load earlier terminal output, search for an error, move between matches and jump back to the latest line. Timestamps help locate a run.</span><span lang="zh">向前加载历史输出，搜索报错，在命中行间跳转，再回到最新输出。时间戳方便定位对应的执行记录。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Copy clean code</span><span lang="zh">精确复制代码</span></dt>
+            <dd><span lang="en">Long-press to adjust a selection with handles and a magnifier. Use the text picker to remove terminal borders and copy individual lines, commands or code blocks.</span><span lang="zh">长按后用放大镜和拖拽手柄调整选区。打开「自由选词复制」去掉终端框线，按行、命令或代码块复制。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Watch two panes</span><span lang="zh">并排看日志和任务</span></dt>
+            <dd><span lang="en">Open tabs or split a workspace horizontally or vertically on supported layouts. Zoom into a pane to read a wrapped log, then restore the layout.</span><span lang="zh">在支持的布局中新增标签、左右或上下分屏。单独放大一个面板看长日志，再恢复多面板布局。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Handle an exit</span><span lang="zh">排查异常退出</span></dt>
+            <dd><span lang="en">Check the exit code and enable hc keep per terminal where available. Restoring a process does not guarantee recovery of the agent’s conversation. Use session history for that.</span><span lang="zh">查看异常退出码，按终端启用 hc keep。进程重新拉起后，对话上下文未必恢复，续接原对话请从历史会话进入。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-gateway" data-group="mac">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h6v5H3zM15 4h6v5h-6zM9 16h6v5H9zM6 9v3h12V9M12 12v4"/></svg>
+          <span><span lang="en">Magpie gateway &amp; model routing</span><span lang="zh">Magpie 网关与模型路由</span><small><span lang="en">Mac → Magpie · Requires a local gateway</span><span lang="zh">Mac 管理 → 网关 · 需本机安装 Magpie</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Check the gateway</span><span lang="zh">检查网关</span></dt>
+            <dd><span lang="en">Inspect availability, latency, routing groups and agent-to-model bindings. These controls require a configured Magpie instance on the Mac.</span><span lang="zh">检查可用性、延迟、路由组和智能体的模型绑定。使用这些功能需要先在 Mac 上配置 Magpie。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Control tool overhead</span><span lang="zh">管理工具开销</span></dt>
+            <dd><span lang="en">Review RTK savings and toggle it per agent. Manage MCP and skill routing, inspect memory use and stop selected standalone MCP processes.</span><span lang="zh">查看 RTK 节省统计，按智能体启停。管理 MCP 和技能路由，查看内存占用，按需结束独立 MCP 进程。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Switch profiles and accounts</span><span lang="zh">切换模型与账号</span></dt>
+            <dd><span lang="en">Save, switch or delete model profiles. Review masked account quotas and rotate to the next configured account when supported.</span><span lang="zh">保存、切换或删除模型配置快照。查看已脱敏账号的额度，支持轮换时可切到下一个已配置账号。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-resources" data-group="agents">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+          <span><span lang="en">AI quotas &amp; cloud GPU status</span><span lang="zh">AI 额度与云端 GPU</span><small><span lang="en">Agents → Resource bar · Optional integrations</span><span lang="zh">Agent 管理 → 资源栏 · 按需接入</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Check remaining quota</span><span lang="zh">查看订阅余量</span></dt>
+            <dd><span lang="en">Inspect remaining usage and reset windows where the provider reports them. Some CLIs need status-line setup and a new interaction before the first reading.</span><span lang="zh">在供应商提供数据时查看额度余量和重置时间。部分命令行工具需先配置状态行，再完成一次交互才会显示读数。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Check compute capacity</span><span lang="zh">查看云端算力</span></dt>
+            <dd><span lang="en">With the Colab tooling configured on your Mac, inspect running instances, queued jobs, available compute units and estimated time remaining. Check stale data and unregistered instance warnings before acting.</span><span lang="zh">Mac 配好 Colab 工具后，可看运行实例、排队任务、剩余计算单元及预计可用时长。操作前留意缓存时间和未登记实例提醒。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-config" data-group="agents">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3M6 5h4v4H6zM14 15h4v4h-4z"/></svg>
+          <span><span lang="en">Agent configuration &amp; backups</span><span lang="zh">智能体配置、规则与备份</span><small><span lang="en">Agents → Space → More → Agent configuration</span><span lang="zh">Agent 管理 → 空间 → 更多 → Agent 配置</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Tune an agent</span><span lang="zh">调整全局与项目配置</span></dt>
+            <dd><span lang="en">Choose the agent and scope. Search model, permission, interface and behavior settings. Show only modified fields or reset a field to its default.</span><span lang="zh">选择智能体和配置范围，搜索模型、权限、界面和行为设置。可以只看已修改字段，也可逐项恢复默认值。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Compare documentation</span><span lang="zh">对照工具文档</span></dt>
+            <dd><span lang="en">Sync supported configuration references and inspect new keys, changed defaults and unrecognized local settings before editing.</span><span lang="zh">同步支持的配置文档，核对新增字段、默认值变化及未收录的本地设置，再决定如何修改。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Set project rules</span><span lang="zh">维护项目规则</span></dt>
+            <dd><span lang="en">Open the workspace menu to create, preview or edit AGENTS.md. Keep build instructions and review conventions alongside the repository.</span><span lang="zh">从空间菜单创建、预览或编辑 AGENTS.md，让构建步骤和评审约定跟项目放在一起。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Back up before changes</span><span lang="zh">备份与恢复</span></dt>
+            <dd><span lang="en">Save a masked local snapshot or export a passphrase-encrypted backup to ~/herdr-files. Restoring a local snapshot first saves the current configuration. Masked copies may need credentials re-entered.</span><span lang="zh">保存脱敏的本地快照，或用口令加密导出备份至 ~/herdr-files。恢复本地快照前会先保存当前配置，脱敏副本可能需要重新填写凭据。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <details id="feature-safety" data-group="settings">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l8 3v6q0 7-8 11-8-4-8-11V5zM8 11l3 3 5-5"/></svg>
+          <span><span lang="en">Connection, privacy &amp; preferences</span><span lang="zh">连接、隐私与个人偏好</span><small><span lang="en">Settings → Connection / More settings</span><span lang="zh">设置 → 连接 / 更多设置</span></small></span>
+        </summary>
+        <dl>
+          <div>
+            <dt><span lang="en">Choose a route</span><span lang="zh">选择连接方式</span></dt>
+            <dd><span lang="en">Pair by QR code and verify the four symbols. Choose automatic routing, LAN only or a configured self-hosted relay. Check connection status, background operation and battery restrictions after a network change.</span><span lang="zh">扫码配对并核对四个表情。可选自动、仅局域网或已配置的自建中继。切网后可检查连接状态、后台保活和电池限制。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Protect sensitive actions</span><span lang="zh">保护敏感操作</span></dt>
+            <dd><span lang="en">Optionally require biometric or device authentication for selected high-risk commands, file changes and Git pushes. Enabled by default, local masking hides common key and token patterns during supported copy operations. Check text before sharing.</span><span lang="zh">可为部分高风险命令、文件改动和 Git 推送开启指纹或锁屏验证。默认开启的本地脱敏会在支持的复制操作中遮蔽常见密钥和令牌，分享前仍需核对。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Adapt to the screen</span><span lang="zh">调节显示</span></dt>
+            <dd><span lang="en">Choose English or Simplified Chinese, adjust the font and theme, and use automatic or manual night dimming for low-light work.</span><span lang="zh">切换英文或简体中文，调整字号和明暗主题。弱光下可使用自动或手动夜间遮罩。</span></dd>
+          </div>
+          <div>
+            <dt><span lang="en">Maintain the connection</span><span lang="zh">诊断与升级</span></dt>
+            <dd><span lang="en">Run a notification test, record and export local diagnostics, check app and Companion updates, allow automatic Wi-Fi downloads or forget the paired Mac. To revoke a phone from the Mac, see the FAQ below.</span><span lang="zh">测试通知、记录和导出本地诊断、检查应用与 Companion 更新、开启 Wi-Fi 自动下载，或忘记已配对的 Mac。在 Mac 端撤销手机授权的方法见下方常见问题。</span></dd>
+          </div>
+        </dl>
+      </details>
+      <p id="no-results" hidden><span lang="en">No matches. Try “Git”, “voice” or “GPU”.</span><span lang="zh">没有匹配项。试试「Git」「语音」或「GPU」。</span></p>
     </div>
   </section>
   <section id="demo">
@@ -95,7 +413,7 @@
       <div>
         <div class="label"><span lang="en">Product demo</span><span lang="zh">操作演示</span></div>
         <h2><span lang="en">From prompt to approval.</span><span lang="zh">处理一次修改请求。</span></h2>
-        <p><span lang="en">Follow a login fix in the Android app. This silent recording uses the built-in sample workspace on an emulator.</span><span lang="zh">跟着录屏处理一次登录修复。视频在 Android 模拟器上录制，使用应用内置示例数据，无声。</span></p>
+        <p><span lang="en">Follow a login fix in the Android app. This silent recording shows the built-in sample workspace in v1.2.8 on an emulator.</span><span lang="zh">跟着录屏处理一次登录修复。视频在 Android 模拟器上用 1.2.8 版内置示例录制，无声。</span></p>
         <div class="chapters">
           <button data-time="0"><time>00:00</time><span lang="en">Open “Try it” without pairing</span><span lang="zh">点「试一试」，无需配对</span></button>
           <button data-time="4"><time>00:04</time><span lang="en">Review the login.ts request</span><span lang="zh">查看 login.ts 的修改请求</span></button>
@@ -140,6 +458,8 @@
   <section class="wrap block two" id="faq">
     <h2><span lang="en">Questions</span><span lang="zh">常见问题</span></h2>
     <div>
+      <details><summary><span lang="en">What can I try without a Mac?</span><span lang="zh">没有 Mac 能体验哪些功能？</span></summary>
+        <p><span lang="en">Tap “Try it” to explore sample tasks, answer a permission prompt and read terminal output. Real projects, session history, Mac controls and usage data require a paired computer. Gateway and cloud metrics need their own integrations.</span><span lang="zh">点「试一试」即可浏览示例任务、回复权限请求、阅读终端输出。真实项目、历史会话、Mac 控制和用量数据需要配对电脑，网关及云端算力还需单独接入。</span></p></details>
       <details><summary><span lang="en">Can I return to an older conversation?</span><span lang="zh">能接着上次的对话工作吗？</span></summary>
         <p><span lang="en">Browse session history on the paired Mac. Choose a previous task to resume it with its original agent CLI. Available history depends on what each tool stores locally.</span><span lang="zh">在已配对 Mac 的会话历史中找到之前的任务，选择恢复，由原来的智能体命令行工具继续处理。可恢复的记录取决于各工具在本地保存的历史。</span></p></details>
       <details><summary><span lang="en">How can I check a build from my phone?</span><span lang="zh">怎样在手机上检查构建结果？</span></summary>
