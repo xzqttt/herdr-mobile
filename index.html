@@ -1,139 +1,160 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Herdr Mobile</title>
-  <meta name="description" content="Herdr Mobile：在手机上使用电脑上运行的 Herdr agent，支持 Android 与 iOS。">
-  <meta name="theme-color" content="#6C5CE7">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236C5CE7'/%3E%3Cstop offset='.55' stop-color='%23A855F7'/%3E%3Cstop offset='1' stop-color='%23FF3D8B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1024' height='1024' rx='208' fill='url(%23g)'/%3E%3Cpath d='M280 392 500 512 280 632' fill='none' stroke='%23fff' stroke-width='104' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M568 632h176' stroke='%23CCFF33' stroke-width='104' stroke-linecap='round'/%3E%3Cpath d='M744 232l-42 120h78l-90 142 26-100h-74z' fill='%23CCFF33'/%3E%3C/svg%3E">
-  <style>
-    :root{color-scheme:dark}
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;color:#f7f4ff;background:radial-gradient(ellipse 80% 60% at 80% 0%,rgba(255,61,139,.3),transparent 60%),radial-gradient(ellipse 70% 55% at 10% 0%,rgba(108,92,231,.4),transparent 62%),#09070f;font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
-    main{width:min(100%,440px);text-align:center}
-    .icon{width:88px;height:88px;border-radius:24px;box-shadow:0 18px 44px rgba(108,92,231,.4)}
-    h1{margin:20px 0 8px;font-size:32px;letter-spacing:-.04em}
-    p{margin:0;color:#b9b1d6;font-size:15px}
-    .meta{margin-top:10px;font-size:13px;color:#9b93bb}
-    .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;margin-top:28px;border:0;border-radius:16px;background:linear-gradient(100deg,#ccff33,#9dff5c);color:#140b26;font:800 16px/1 inherit;cursor:pointer;text-decoration:none}
-    .btn:hover{filter:brightness(1.05)}
-    .btn:disabled{opacity:.6;cursor:wait}
-    .secondary{display:block;margin-top:12px;color:#b9b1d6;font-size:14px;text-decoration:none}
-    .secondary:hover{color:#fff}
-    .progress{display:none;margin-top:14px;font-size:13px;color:#b9b1d6}
-    .bar{height:6px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin-bottom:8px}
-    .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8b7bff,#ff5c9f)}
-    footer{margin-top:32px;font-size:12px;color:#7d759c}
-    footer a{color:#9b93bb;text-decoration:none}
-    footer a:hover{color:#fff}
-  </style>
+  <title>Herdr Mobile — Control coding agents from Android</title>
+  <meta name="description" content="Follow Claude Code, Codex and other coding agents on your Mac from Android. Review edits, answer prompts and open a live terminal. Watch the demo and pair your phone.">
+  <meta property="og:title" content="Herdr Mobile — Your coding agents, in your pocket.">
+  <meta property="og:description" content="Review agent requests and control your Mac’s terminal from Android. Watch the 24-second demo.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://xzqttt.github.io/herdr-mobile/assets/share.jpg">
+  <meta property="og:image:alt" content="Herdr Mobile running on Android with Claude Code and Codex">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/geist.woff2">
+  <link rel="stylesheet" href="site.css">
+  <script src="language.js"></script>
+  <script defer src="site.js"></script>
 </head>
-<body>
-<main>
-  <svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6C5CE7"/><stop offset=".55" stop-color="#A855F7"/><stop offset="1" stop-color="#FF3D8B"/></linearGradient></defs><rect x="64" y="64" width="896" height="896" rx="208" fill="url(#bg)"/><path d="M280 392 500 512 280 632" fill="none" stroke="#fff" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/><path d="M568 632h176" stroke="#CCFF33" stroke-width="104" stroke-linecap="round"/><path d="M744 232l-42 120h78l-90 142 26-100h-74z" fill="#CCFF33"/></svg>
-  <h1>Herdr Mobile</h1>
-  <p>在手机上连接你的电脑，随时查看并回应正在运行的 Herdr agent。端到端加密，免 SSH、免中转服务器。</p>
-  <div class="meta" id="meta">仅支持 Android 与 iOS</div>
-
-  <button class="btn" id="download" disabled>准备下载…</button>
-  <a class="secondary" id="ios" href="https://github.com/xzqttt/herdr-mobile-client/blob/main/app/ios/README.md" target="_blank" rel="noopener">iOS 安装说明</a>
-  <div class="progress" id="progress">
-    <div class="bar"><i id="fill"></i></div>
-    <div id="ptext"></div>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6q0 7-8 11-8-4-8-11V5zM8.5 11.5 11 14l5-5"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="brand"><img src="assets/icon.svg" alt="">Herdr Mobile</a>
+    <nav id="links">
+      <a href="#features"><span lang="en">Features</span><span lang="zh">功能</span></a>
+      <a href="#demo"><span lang="en">Demo</span><span lang="zh">演示</span></a>
+      <a href="#setup"><span lang="en">Setup</span><span lang="zh">安装指南</span></a>
+      <a href="#faq"><span lang="en">FAQ</span><span lang="zh">常见问题</span></a>
+    </nav>
+    <div class="tools">
+      <button id="language"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg><span lang="en">中文</span><span lang="zh">English</span></button>
+      <a class="button compact" href="#setup"><span lang="en">Download</span><span lang="zh">下载</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg></button>
+    </div>
   </div>
-
-  <footer><a href="privacy.html">隐私说明</a> · 私有自维护版本</footer>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap split">
+      <div class="intro">
+        <div class="badge"><i></i><span id="version">Herdr Mobile</span><b></b>Android + macOS</div>
+        <h1><span lang="en">Your coding agents,<br><em>in your pocket.</em></span><span lang="zh">把编程智能体<br><em>装进口袋。</em></span></h1>
+        <p><span lang="en">Let your agents run on your Mac. Review changes, approve requests, and take over the terminal from your Android phone.</span><span lang="zh">让智能体在 Mac 上继续工作。用 Android 手机查看代码改动、回应权限请求，随时接手终端。</span></p>
+        <div class="actions">
+          <a href="#setup" class="button primary"><svg aria-hidden="true"><use href="#arrow"/></svg><span lang="en">Get Herdr Mobile</span><span lang="zh">获取 Herdr Mobile</span></a>
+          <a href="#demo" class="button outline" id="watch"><svg aria-hidden="true"><use href="#play"/></svg><span lang="en">Watch demo</span><span lang="zh">观看演示</span><small>0:24</small></a>
+        </div>
+        <div class="trust"><svg aria-hidden="true"><use href="#shield"/></svg><span lang="en">End-to-end encrypted · No account required</span><span lang="zh">端到端加密 · 无需注册账号</span></div>
+      </div>
+      <div class="scene">
+        <canvas aria-hidden="true"></canvas>
+        <div class="phone"><img src="assets/screen.webp" width="1080" height="2280" alt="Herdr Mobile showing a Claude Code permission request and a running Codex task" fetchpriority="high"></div>
+      </div>
+    </div>
+  </section>
+  <div class="integrations">
+    <div class="wrap agents">
+      <div class="label"><span lang="en">Works with</span><span lang="zh">支持的智能体</span></div>
+      <div><img alt="" src="assets/claude.svg">Claude Code</div>
+      <div><img alt="" src="assets/codex.svg">Codex</div>
+      <div><img alt="" src="assets/opencode.svg">OpenCode</div>
+      <div><img alt="" src="assets/antigravity.svg">Antigravity</div>
+      <div><img alt="" src="assets/pi.svg">Pi</div>
+      <div><img alt="" src="assets/omp.svg">OMP</div>
+    </div>
+  </div>
+  <section class="wrap block two" id="features">
+    <div>
+      <div class="label"><span lang="en">Features</span><span lang="zh">产品功能</span></div>
+      <h2><span lang="en">Step away from<br> your desk.</span><span lang="zh">离开工位，<br>也能跟进开发。</span></h2>
+      <p><span lang="en">Your project, tools and running sessions stay on your Mac. Herdr Mobile connects to them through a small macOS companion.</span><span lang="zh">项目、开发工具和会话都留在 Mac 上。手机通过 macOS 上的 Companion 连接它们。</span></p>
+    </div>
+    <div class="rows">
+      <article><h3><span lang="en">Find what needs you</span><span lang="zh">优先处理等待中的任务</span></h3>
+        <p><span lang="en">Filter agents by status across workspaces. When a task pauses, check the project, branch and requested action before answering.</span><span lang="zh">按状态筛选不同工作区的智能体。任务暂停时，先确认项目、分支和请求的操作，再决定如何回复。</span></p></article>
+      <article><h3><span lang="en">Answer in context</span><span lang="zh">带着上下文回复</span></h3>
+        <p><span lang="en">Allow a single edit, decline it, or open the live terminal to read earlier output and send a follow-up instruction.</span><span lang="zh">可以只允许本次修改，也可以拒绝。需要更多信息时，打开实时终端翻看历史输出，继续补充指令。</span></p></article>
+      <article><h3><span lang="en">Inspect the result</span><span lang="zh">核对实际交付</span></h3>
+        <p><span lang="en">Read the Git diff, browse workspace files and open generated HTML reports. Preview a local development server on your phone through the paired Mac.</span><span lang="zh">查看 Git 差异、浏览工作区文件、打开生成的 HTML 报告。还可以通过已配对的 Mac 在手机上预览本地开发服务。</span></p></article>
+    </div>
+  </section>
+  <section id="demo">
+    <div class="wrap block two tour">
+      <div class="film">
+        <video controls playsinline preload="none" poster="assets/screen.webp" aria-label="Herdr Mobile demo" src="assets/demo.mp4">
+          <track kind="captions" srclang="en" label="English" src="assets/en.vtt">
+          <track kind="captions" srclang="zh" label="简体中文" src="assets/zh.vtt">
+        </video>
+      </div>
+      <div>
+        <div class="label"><span lang="en">Product demo</span><span lang="zh">操作演示</span></div>
+        <h2><span lang="en">From prompt to approval.</span><span lang="zh">处理一次修改请求。</span></h2>
+        <p><span lang="en">Follow a login fix in the Android app. This silent recording uses the built-in sample workspace on an emulator.</span><span lang="zh">跟着录屏处理一次登录修复。视频在 Android 模拟器上录制，使用应用内置示例数据，无声。</span></p>
+        <div class="chapters">
+          <button data-time="0"><time>00:00</time><span lang="en">Open “Try it” without pairing</span><span lang="zh">点「试一试」，无需配对</span></button>
+          <button data-time="4"><time>00:04</time><span lang="en">Review the login.ts request</span><span lang="zh">查看 login.ts 的修改请求</span></button>
+          <button data-time="7"><time>00:07</time><span lang="en">Approve once and check progress</span><span lang="zh">允许这一次，跟进执行进度</span></button>
+          <button data-time="15"><time>00:15</time><span lang="en">See the next alert and revisit the edit</span><span lang="zh">查看新提醒，回看刚才的编辑</span></button>
+        </div>
+        <a class="inline" href="assets/demo.mp4" download><span lang="en">Download video</span><span lang="zh">下载视频</span> (MP4)</a>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block two" id="setup">
+    <div>
+      <div class="label"><span lang="en">Quick start</span><span lang="zh">快速开始</span></div>
+      <h2><span lang="en">Pair your devices.</span><span lang="zh">连接手机和电脑。</span></h2>
+      <p><span lang="en">Start on the same local network. Keep your Mac awake and your coding agent installed and signed in there.</span><span lang="zh">先将两台设备接入同一局域网。保持 Mac 唤醒，在 Mac 上安装并登录要用的智能体。</span></p>
+    </div>
+    <div class="rows">
+      <article>
+        <h3><span lang="en">Install the Android app</span><span lang="zh">安装 Android 应用</span></h3>
+        <p>Android 9+ · ARM64 <span id="meta"></span></p>
+        <button class="button primary" id="download" disabled><svg aria-hidden="true"><use href="#arrow"/></svg><span lang="en">Download APK</span><span lang="zh">下载 APK</span></button>
+        <progress hidden value="0" max="100"></progress>
+        <div id="status" role="status"></div>
+        <details id="hash" hidden><summary>SHA-256</summary><code></code></details>
+        <p><span lang="en">Open the APK on your phone. To explore first, tap “Try it” on the pairing screen.</span><span lang="zh">在手机上打开 APK 安装。想先体验，可在配对页点「试一试」。</span></p>
+      </article>
+      <article>
+        <h3><span lang="en">Set up your Mac</span><span lang="zh">在 Mac 上安装 Companion</span></h3>
+        <p><span lang="en">Install herdr-core first. Check that <code>hc --version</code> prints an hc version. Then run these commands in Terminal to install Companion for Apple silicon or Intel and start it at login.</span><span lang="zh">先安装 herdr-core，确认 <code>hc --version</code> 能显示 hc 版本。在终端运行以下命令，自动选择 Apple 芯片或 Intel 版本并设置登录自启。</span></p>
+        <a class="inline" href="https://herdr.dev/core/"><span lang="en">Get herdr-core ↗</span><span lang="zh">安装 herdr-core ↗</span></a>
+        <div class="shell">
+          <div>macOS<button id="copy"><span lang="en">Copy</span><span lang="zh">复制</span></button></div>
+          <pre id="commands" tabindex="0"></pre>
+        </div>
+      </article>
+      <article>
+        <h3><span lang="en">Scan and confirm</span><span lang="zh">扫码并确认</span></h3>
+        <p><span lang="en">Tap “Scan QR code” on Android. Compare the four symbols on both screens and type <code>y</code> on the Mac only if they match. Open a workspace, then select a running agent or start one with +.</span><span lang="zh">在 Android 上扫描终端里的二维码。核对两端的四个表情，完全一致后再在 Mac 输入 <code>y</code>。进入工作区，选择运行中的智能体，或点 + 新建任务。</span></p>
+      </article>
+    </div>
+  </section>
+  <section class="wrap block two" id="faq">
+    <h2><span lang="en">Questions</span><span lang="zh">常见问题</span></h2>
+    <div>
+      <details><summary><span lang="en">Can I return to an older conversation?</span><span lang="zh">能接着上次的对话工作吗？</span></summary>
+        <p><span lang="en">Browse session history on the paired Mac. Choose a previous task to resume it with its original agent CLI. Available history depends on what each tool stores locally.</span><span lang="zh">在已配对 Mac 的会话历史中找到之前的任务，选择恢复，由原来的智能体命令行工具继续处理。可恢复的记录取决于各工具在本地保存的历史。</span></p></details>
+      <details><summary><span lang="en">How can I check a build from my phone?</span><span lang="zh">怎样在手机上检查构建结果？</span></summary>
+        <p><span lang="en">Read the build output in the terminal. Open the HTML report list to filter generated pages by name or source, or use the Mac console to find a listening port and preview a running development server. Check the current Git branch and changed files before requesting another edit.</span><span lang="zh">先在终端查看构建日志。打开 HTML 报告列表，按名称或来源查找生成的页面。也可以从 Mac 控制台查看监听端口，预览正在运行的开发服务。确认当前 Git 分支和变更文件后，再发起下一轮修改。</span></p></details>
+      <details><summary><span lang="en">Can I use it away from home?</span><span lang="zh">离开局域网后还能使用吗？</span></summary>
+        <p><span lang="en">The setup above uses a direct LAN connection. For other networks, configure your own relay using Companion’s <code>--routes lan,relay</code>, <code>--relay</code> and <code>--relay-token-file</code> options. Both routes use Noise end-to-end encryption.</span><span lang="zh">上面的步骤只开启局域网直连。需要跨网访问时，请自建中继，并配置 Companion 的 <code>--routes lan,relay</code>、<code>--relay</code> 和 <code>--relay-token-file</code> 参数。两种路径都使用 Noise 端到端加密。</span></p></details>
+      <details><summary><span lang="en">What can a paired phone access?</span><span lang="zh">配对后的手机有哪些权限？</span></summary>
+        <p><span lang="en">It can run commands, read and edit workspace files, and access local services through your Mac. Pair only devices you trust. List phones with <code>~/.local/bin/herdr-mobile devices</code> and remove access with <code>~/.local/bin/herdr-mobile revoke &lt;id&gt;</code>.</span><span lang="zh">手机能执行命令、读写工作区文件和访问 Mac 本地服务。只配对可信设备。用 <code>~/.local/bin/herdr-mobile devices</code> 查看设备，用 <code>~/.local/bin/herdr-mobile revoke &lt;id&gt;</code> 撤销授权。</span></p></details>
+      <details><summary><span lang="en">Why is my session missing?</span><span lang="zh">为什么看不到会话？</span></summary>
+        <p><span lang="en">Check that Companion can find <code>hc</code> on your PATH or in <code>~/.local/bin</code>. Use <code>hc ls</code> to see managed terminals. A command running in an ordinary shell may not appear.</span><span lang="zh">检查 Companion 能否在 PATH 或 <code>~/.local/bin</code> 找到 <code>hc</code>。用 <code>hc ls</code> 查看托管终端，普通 Shell 中独立运行的命令可能不会出现。</span></p></details>
+      <details><summary><span lang="en">Do I need another subscription?</span><span lang="zh">需要额外订阅吗？</span></summary>
+        <p><span lang="en">Herdr Mobile requires no account. You bring your own agent tools and credentials on the Mac. Your existing providers’ pricing and usage limits still apply.</span><span lang="zh">Herdr Mobile 无需注册账号，沿用 Mac 上已有的智能体工具和凭据。模型服务仍按各供应商的规则计费和限额。</span></p></details>
+    </div>
+  </section>
 </main>
-
-<script>
-(function () {
-  const btn = document.getElementById('download');
-  const meta = document.getElementById('meta');
-  const progress = document.getElementById('progress');
-  const fill = document.getElementById('fill');
-  const ptext = document.getElementById('ptext');
-  let manifest = null;
-
-  async function sha256Hex(buf) {
-    const d = await crypto.subtle.digest('SHA-256', buf);
-    return Array.from(new Uint8Array(d)).map(b => b.toString(16).padStart(2, '0')).join('');
-  }
-
-  fetch('manifest.json?t=' + Date.now(), { cache: 'no-store' })
-    .then(r => r.ok ? r.json() : null)
-    .then(data => {
-      if (!data || !data.apk) return;
-      manifest = data;
-      meta.textContent = 'Android v' + data.version + (data.version_code ? ' (Build ' + data.version_code + ')' : '') + ' · iOS 支持';
-      btn.disabled = false;
-      btn.textContent = '下载 Android APK';
-    })
-    .catch(() => { btn.textContent = '加载版本信息失败'; });
-
-  btn.addEventListener('click', async () => {
-    const apk = manifest && manifest.apk;
-    if (!apk) return;
-    const chunks = apk.chunks || [];
-    if (!chunks.length) { if (apk.tos_url) location.href = apk.tos_url; return; }
-    btn.disabled = true;
-    progress.style.display = 'block';
-    const results = new Array(chunks.length);
-    const loaded = new Array(chunks.length).fill(0);
-    const total = apk.bytes;
-    const started = performance.now();
-    const render = () => {
-      const done = loaded.reduce((a, b) => a + b, 0);
-      const pct = Math.min(100, done * 100 / total);
-      const sec = Math.max(0.1, (performance.now() - started) / 1000);
-      fill.style.width = pct.toFixed(1) + '%';
-      ptext.textContent = (done / 1048576).toFixed(1) + ' / ' + (total / 1048576).toFixed(1) + ' MiB (' + pct.toFixed(0) + '%) · ' + ((done / 1048576) / sec).toFixed(2) + ' MiB/s';
-    };
-    let cursor = 0;
-    async function worker() {
-      while (cursor < chunks.length) {
-        const idx = cursor++;
-        const c = chunks[idx];
-        for (let attempt = 1; ; attempt++) {
-          try {
-            const resp = await fetch(c.path + (c.path.includes('?') ? '&' : '?') + 'v=' + String(c.sha256 || '').slice(0, 12), { cache: 'force-cache' });
-            if (!resp.ok) throw new Error('HTTP ' + resp.status);
-            const buf = await resp.arrayBuffer();
-            loaded[idx] = buf.byteLength;
-            render();
-            if (c.sha256 && crypto && crypto.subtle && await sha256Hex(buf) !== c.sha256) throw new Error('分片校验不匹配');
-            results[idx] = buf;
-            break;
-          } catch (e) {
-            if (attempt >= 3) throw e;
-            await new Promise(r => setTimeout(r, 400 * attempt));
-          }
-        }
-      }
-    }
-    try {
-      const pool = [];
-      for (let i = 0; i < Math.min(6, chunks.length); i++) pool.push(worker());
-      await Promise.all(pool);
-      ptext.textContent = '校验通过，正在保存…';
-      const blob = new Blob(results, { type: 'application/vnd.android.package-archive' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = apk.filename || 'Herdr-Mobile.apk';
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 60000);
-      btn.disabled = false;
-      btn.textContent = '下载完成，点击可重新下载';
-    } catch (e) {
-      ptext.textContent = '下载失败：' + e.message;
-      btn.disabled = false;
-      btn.textContent = '重新下载 Android APK';
-    }
-  });
-})();
-</script>
+<footer class="wrap"><a href="#top" class="brand"><img src="assets/icon.svg" alt="">Herdr Mobile</a><a href="privacy.html"><span lang="en">Privacy</span><span lang="zh">隐私说明</span></a><a href="manifest.json"><span lang="en">Release manifest</span><span lang="zh">版本清单</span></a></footer>
 </body>
 </html>

@@ -63,13 +63,6 @@
       "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/herdr-mobile/releases/download/v1.2.8/Herdr-Mobile.apk.bin",
       "bytes": 29123512,
       "sha256": "7a8247976da1fc3c65476c7a32f470f3a4ea89e403a41e56c23c06730b6ee80b"
-    },
-    "ios": {
-      "version": "1.2.8",
-      "build": 34,
-      "label": "查看 iOS 安装方式",
-      "url": "",
-      "notes": "iOS 端随源码自行构建或通过 TestFlight 分发，版本与 Android 同步。"
     }
   }
 }

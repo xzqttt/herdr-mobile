@@ -1,15 +1,31 @@
 <!doctype html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Herdr Mobile · 隐私说明</title>
-<style>body{margin:0;background:#09070f;color:#f7f4ff;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC",system-ui,sans-serif}.wrap{width:min(760px,90%);margin:auto;padding:48px 0}h1{font-size:32px;letter-spacing:-.03em}p,li{color:#b9b1d6}a{color:#ccff33}code{background:rgba(108,92,231,.18);padding:2px 6px;border-radius:6px}</style></head>
-<body><div class="wrap">
-<h1>Herdr Mobile 隐私说明</h1>
-<p>Herdr Mobile 是自用私有版本，不提供账号、不做云端中转，也不收集个人数据。</p>
-<ul>
-<li>手机与电脑之间通过局域网直连（LAN）或你指定的自建中继（Relay）进行 Noise 端到端加密连接。</li>
-<li>配对凭证、聊天记录、终端快照仅保存在你的手机与电脑本地。</li>
-<li>应用更新只访问本页同源的 <code>manifest.json</code> 与电脑端 Companion 校验过的签名清单，用于下载新版本。</li>
-<li>应用不包含第三方统计、广告或行为追踪 SDK。</li>
-</ul>
-<p><a href="./">返回下载首页</a></p>
-</div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy · Herdr Mobile</title>
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="site.css">
+  <script src="language.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/icon.svg" alt="">Herdr Mobile</a>
+  <button id="language"><span lang="en">中文</span><span lang="zh">English</span></button>
+</div></header>
+<main class="wrap two block">
+  <div><h1><span lang="en">Privacy</span><span lang="zh">隐私说明</span></h1>
+  <a class="inline" href="index.html"><span lang="en">Back to Herdr Mobile</span><span lang="zh">返回官网</span></a></div>
+  <div class="rows">
+    <article><h3><span lang="en">Visiting this site</span><span lang="zh">访问官网</span></h3>
+      <p><span lang="en">This site stores your language preference in this browser. Fonts, video and captions are hosted with the site. The site and download hosts receive normal web requests, including your IP address. We use no advertising or analytics scripts.</span><span lang="zh">本站在浏览器中保存你的语言偏好。字体、视频和字幕随站点托管。站点和下载服务器会收到包含 IP 地址的常规网络请求。本站未引入广告或统计脚本。</span></p></article>
+    <article><h3><span lang="en">Pairing and access</span><span lang="zh">配对与权限</span></h3>
+      <p><span lang="en">Herdr Mobile has no account service. Pairing credentials and terminal snapshots stay on your devices. LAN and optional self-hosted relay connections use Noise end-to-end encryption. A relay can see connection metadata. A paired phone can run commands and access files on your Mac.</span><span lang="zh">Herdr Mobile 无需账号，配对凭据和终端快照保存在设备本地。局域网连接和可选的自建中继连接使用 Noise 端到端加密。中继可看到连接元数据。已配对手机能在 Mac 上执行命令、访问文件。</span></p></article>
+    <article><h3><span lang="en">Updates and other services</span><span lang="zh">更新与外部服务</span></h3>
+      <p><span lang="en">Updates contact release servers for manifests and downloads. Your coding agents, model providers and any external services you open have their own data policies. Review these before sharing code, files or speech.</span><span lang="zh">软件更新时会访问发布服务器以获取清单和安装包。你使用的智能体、模型供应商和其他外部服务有各自的数据政策。分享代码、文件或语音前请先了解相关条款。</span></p></article>
+    <article><h3><span lang="en">Remove access</span><span lang="zh">撤销访问</span></h3>
+      <p><span lang="en">On your Mac, run <code>~/.local/bin/herdr-mobile devices</code> to find the phone ID. Then run <code>~/.local/bin/herdr-mobile revoke &lt;id&gt;</code>. Revoking access does not erase previously saved copies.</span><span lang="zh">在 Mac 上运行 <code>~/.local/bin/herdr-mobile devices</code> 查看手机 ID，然后运行 <code>~/.local/bin/herdr-mobile revoke &lt;id&gt;</code>。撤销访问不会删除已保存的副本。</span></p></article>
+  </div>
+</main>
+</body>
+</html>
