@@ -175,10 +175,12 @@ async function loadRelease() {
     $('#commands').textContent = [
       'arch=$(uname -m)',
       '[ "$arch" = x86_64 ] && arch=amd64',
-      'bin="$HOME/.local/bin/herdr-mobile"',
+      'bin="$HOME/.local/bin/17vela"',
       'mkdir -p "$HOME/.local/bin" &&',
       'curl -fSL "' + dir + 'herdr-mobile-macos-$arch" -o "$bin.new" &&',
       'chmod +x "$bin.new" && mv "$bin.new" "$bin" &&',
+      'ln -sf "$bin" "$HOME/.local/bin/vela" &&',
+      'ln -sf "$bin" "$HOME/.local/bin/herdr-mobile" &&',
       '"$bin" start --routes lan &&',
       '"$bin" pair',
     ].join('\n')
