@@ -159,6 +159,19 @@ async function loadRelease() {
     if (heroVer) heroVer.textContent = 'v' + data.version
     $('#hash code').textContent = apk.sha256
     $('#hash').hidden = false
+    const mac = data.platforms?.macos
+    const macBtn = $('#download-macos')
+    if (macBtn && mac?.url && safe.test(mac.url) && mac.bytes && mac.sha256) {
+      macBtn.href = mac.url
+      macBtn.hidden = false
+      const macMeta = $('#macos-meta')
+      if (macMeta) macMeta.textContent = '· v' + (mac.version || data.version) + ' · ' + (mac.bytes / 1048576).toFixed(1) + ' MiB'
+      const macHash = $('#macos-hash')
+      if (macHash) {
+        macHash.querySelector('code').textContent = mac.sha256
+        macHash.hidden = false
+      }
+    }
     $('#commands').textContent = [
       'arch=$(uname -m)',
       '[ "$arch" = x86_64 ] && arch=amd64',

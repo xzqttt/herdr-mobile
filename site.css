@@ -1036,9 +1036,12 @@ a.inline:hover {
   overflow-wrap: anywhere;
 }
 
-#download {
+#download,
+#download-macos {
   margin-top: 16px;
 }
+
+#download-macos[hidden] { display: none; }
 
 progress {
   display: block;
@@ -1058,6 +1061,7 @@ progress[hidden] { display: none; }
 }
 
 #hash,
+#macos-hash,
 #release-notes {
   margin-top: 14px;
   border: 1px solid var(--line);
@@ -1067,9 +1071,11 @@ progress[hidden] { display: none; }
 }
 
 #hash[hidden],
+#macos-hash[hidden],
 #release-notes[hidden] { display: none; }
 
 #hash summary,
+#macos-hash summary,
 #release-notes summary {
   list-style: none;
   display: flex;
@@ -1084,9 +1090,11 @@ progress[hidden] { display: none; }
 }
 
 #hash summary::-webkit-details-marker,
+#macos-hash summary::-webkit-details-marker,
 #release-notes summary::-webkit-details-marker { display: none; }
 
-#hash code {
+#hash code,
+#macos-hash code {
   display: block;
   padding: 10px 14px 12px;
   border-top: 1px solid var(--line);

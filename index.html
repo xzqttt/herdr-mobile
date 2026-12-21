@@ -523,7 +523,14 @@
         <p><span lang="en">Open the APK on your Android phone, or tap “Try it” on the welcome screen to explore offline before pairing.</span><span lang="zh">下载完成后直接在手机打开 APK 安装；想先体验界面，可在配对页点「试一试」。</span></p>
       </article>
       <article>
-        <h3><span lang="en">2. Install Companion on your Mac</span><span lang="zh">2. 在 Mac 上安装 Companion</span></h3>
+        <h3><span lang="en">2. Install 17Vela Desktop on Mac</span><span lang="zh">2. 安装 17Vela Desktop (macOS)</span></h3>
+        <p>macOS 12+ · Apple Silicon <span id="macos-meta"></span></p>
+        <a class="button primary" id="download-macos" hidden download><svg aria-hidden="true"><use href="#arrow"/></svg><span lang="en">Download macOS DMG</span><span lang="zh">下载 macOS DMG</span></a>
+        <details id="macos-hash" hidden><summary>SHA-256</summary><code></code></details>
+        <p><span lang="en">Native Tauri v2 desktop workspace bundling <code>herdr-core</code> (Apache-2.0) and the Companion daemon. Drag 17Vela into Applications to launch multi-pane terminals, Git diffs, and QR mobile pairing.</span><span lang="zh">原生 Tauri v2 桌面指挥舱，内置 <code>herdr-core</code>（Apache-2.0）与 Companion 守护进程。拖入「应用程序」即可使用多分屏终端、Git 差异审查与扫码连手机。</span></p>
+      </article>
+      <article>
+        <h3><span lang="en">3. Or install Companion CLI on Mac</span><span lang="zh">3. 或在 Mac 安装 Companion 命令行</span></h3>
         <p><span lang="en">Install <code>herdr-core</code> first and confirm <code>hc --version</code> responds. Then run the snippet below in Terminal to install Companion for Apple silicon or Intel and enable login startup.</span><span lang="zh">先安装 <code>herdr-core</code>，确认 <code>hc --version</code> 可正常输出。随后在终端执行以下命令，自动匹配 Apple 芯片或 Intel 版本并配置自启动与扫码配对。</span></p>
         <a class="inline" href="https://herdr.dev/core/"><span lang="en">Get herdr-core ↗</span><span lang="zh">安装 herdr-core ↗</span></a>
         <div class="shell">
@@ -532,7 +539,7 @@
         </div>
       </article>
       <article>
-        <h3><span lang="en">3. Scan QR code and confirm</span><span lang="zh">3. 扫码核对并连接</span></h3>
+        <h3><span lang="en">4. Scan QR code and confirm</span><span lang="zh">4. 扫码核对并连接</span></h3>
         <p><span lang="en">Tap “Scan QR code” on Android. Verify the four matching symbols on both screens before typing <code>y</code> on Mac, then open any project space to inspect active agents or launch a new task.</span><span lang="zh">在 Android 端点击「扫描二维码」。确认两端显示的四个表情完全一致后，在 Mac 终端输入 <code>y</code> 完成配对，即可进入工作区控制或新建智能体任务。</span></p>
       </article>
     </div>
