@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const h1Zh = document.querySelector('h1 [lang="zh"]')?.innerText?.replace(/\s*\n\s*/g, ' ').trim()
     document.title = localize(
       enTitle,
-      zhTitle || (h1Zh ? `${h1Zh} · Herdr Mobile` : enTitle)
+      zhTitle || (h1Zh ? `${h1Zh} · 17Vela` : enTitle)
     )
     if (descMeta && zhDesc) {
       descMeta.setAttribute('content', localize(enDesc, zhDesc))
