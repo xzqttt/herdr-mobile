@@ -275,7 +275,7 @@ download.onclick = async () => {
     if (file.size !== apk.bytes || !await matches(await file.arrayBuffer(), apk.sha256)) throw new Error('SHA-256')
     const link = document.createElement('a')
     link.href = URL.createObjectURL(file)
-    link.download = apk.filename || 'Herdr-Mobile.apk'
+    link.download = apk.filename || '17Vela.apk'
     document.body.append(link)
     link.click()
     link.remove()
@@ -357,7 +357,7 @@ document.addEventListener('locale', () => {
   menu.setAttribute('aria-label', localize('Menu', '导航菜单'))
   for (const track of video.textTracks) track.mode = track.language === language ? 'showing' : 'disabled'
   video.setAttribute('aria-label', localize('Android sample workspace demo', 'Android 示例工作区演示'))
-  $('.phone img').alt = localize('Claude Code requesting permission while Codex runs', 'Claude Code 等待授权，Codex 正在运行')
+  $('.phone img').alt = localize('17Vela mobile showing Claude Code approval and Codex running', '17Vela 移动端：Claude Code 等待授权，Codex 正在运行')
   search.placeholder = localize('Search Git, screenshots, tokens…', '搜索 Git、截图、额度…')
   search.setAttribute('aria-label', localize('Search all features', '搜索全部功能'))
   renderCopyButton()
